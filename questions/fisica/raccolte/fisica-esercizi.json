@@ -1,0 +1,907 @@
+{
+  "raccolta": "fisica-esercizi",
+  "materia": "fisica",
+  "nome": "Raccolta di esercizi",
+  "fonte": "Esercizi da un'unica fonte, trascritti dallo studente. Inclusi i quesiti con opzioni trascritte e quelli a completamento; numerazione originale nel campo «numero». Spiegazioni scritte per il banco.",
+  "domande": [
+    {
+      "id": "es-001",
+      "numero": 1,
+      "unita": "u6",
+      "tipo": "completamento",
+      "argomento": "Effetto Joule",
+      "testo": "La dissipazione di potenza per effetto Joule in un conduttore è direttamente proporzionale alla sua …… elettrica.",
+      "accettate": [
+        "resistenza"
+      ],
+      "spiegazione": "La potenza dissipata è P = R · I²: a parità di corrente cresce in proporzione alla resistenza.\n\nAttenzione: scritta come P = V²/R, a parità di tensione la potenza è inversamente proporzionale a R. Il quesito sottintende la corrente fissata."
+    },
+    {
+      "id": "es-002",
+      "numero": 2,
+      "unita": "u2",
+      "tipo": "completamento",
+      "argomento": "Lavoro dell'attrito e compressione di una molla",
+      "testo": "Un blocco di massa 4,0 kg scivola su un piano orizzontale scabro con una velocità iniziale di 5,0 m/s. Nel primo tratto del suo moto, la forza di attrito compie un lavoro di −32 J sul blocco. Subito dopo, il blocco urta l'estremità libera di una molla ideale disposta orizzontalmente e la comprime fino a fermarsi istantaneamente. Sapendo che nel punto di massima compressione l'energia potenziale elastica immagazzinata dalla molla è pari a 6,0 J, il lavoro compiuto dalla forza di attrito sulla massa durante la sola fase di compressione della molla è pari a …… J.",
+      "accettate": [
+        "-12"
+      ],
+      "spiegazione": "Energia cinetica iniziale: ½ · 4,0 · 5,0² = 50 J. Dopo il primo tratto ne restano 50 − 32 = 18 J. Durante la compressione questi 18 J diventano 6,0 J di energia elastica; il resto lo sottrae l'attrito: L = 6,0 − 18 = −12 J.\n\nIl segno è negativo perché l'attrito si oppone al moto."
+    },
+    {
+      "id": "es-003",
+      "numero": 3,
+      "unita": "u3",
+      "tipo": "completamento",
+      "argomento": "Spinta di Archimede e accelerazione",
+      "testo": "Un blocco solido e omogeneo di densità 800 kg/m³ viene tenuto fermo, completamente immerso, sul fondo di una vasca piena d'acqua (densità 1000 kg/m³) e poi lasciato libero. Trascurando la resistenza del fluido al moto e assumendo g = 10 m/s², il modulo dell'accelerazione con cui il blocco inizia a muoversi verso l'alto è pari a …… m/s².",
+      "accettate": [
+        "2,5"
+      ],
+      "spiegazione": "Sul blocco agiscono la spinta ρ(acqua) · V · g verso l'alto e il peso ρ(blocco) · V · g verso il basso. Dividendo la risultante per la massa ρ(blocco) · V: a = (ρ(acqua)/ρ(blocco) − 1) · g = (1000/800 − 1) · 10 = 2,5 m/s². Il volume si semplifica."
+    },
+    {
+      "id": "es-006",
+      "numero": 6,
+      "unita": "u2",
+      "tipo": "completamento",
+      "argomento": "Urto completamente anelastico e molla",
+      "testo": "Un blocco di massa m₁ = 3,0 kg scivola su un piano orizzontale privo di attrito alla velocità di 10 m/s verso destra. Esso urta in modo completamente anelastico un secondo blocco di massa m₂ = 2,0 kg che si muove lungo la stessa direzione verso sinistra, alla velocità di 5,0 m/s. Dopo l'urto, il sistema costituito dai due blocchi fusi insieme colpisce l'estremo libero di una molla ideale orizzontale (inizialmente a riposo e fissata a una parete all'altro estremo) avente costante elastica k = 2000 N/m. La massima compressione della molla è pari a …… cm.",
+      "accettate": [
+        "20"
+      ],
+      "spiegazione": "Nell'urto si conserva la quantità di moto, con i versi: 3,0 · 10 − 2,0 · 5,0 = 20 kg·m/s, quindi v = 20/5,0 = 4,0 m/s. L'energia cinetica dopo l'urto, ½ · 5,0 · 4,0² = 40 J, si trasforma tutta in energia elastica: ½ · 2000 · x² = 40, x = 0,20 m = 20 cm.\n\nL'errore tipico è sommare le quantità di moto senza segno, o conservare l'energia anche nell'urto anelastico."
+    },
+    {
+      "id": "es-007",
+      "numero": 7,
+      "unita": "u6",
+      "tipo": "multipla",
+      "argomento": "Capacità di una batteria in coulomb",
+      "testo": "La capacità di una batteria per smartphone è tipicamente espressa in milliampere-ora (mAh). Se una batteria ha una capacità di 4000 mAh, a quanta carica totale in Coulomb (C) corrisponde?",
+      "opzioni": [
+        "14400 C",
+        "1,11 C",
+        "4 C",
+        "240000 C",
+        "4000 C"
+      ],
+      "corretta": 0,
+      "spiegazione": "Un ampere-ora è la carica trasportata da 1 A in 3600 s: 3600 C. 4000 mAh = 4 Ah = 4 · 3600 C = 14 400 C.\n\nB) 1,11 = 4/3,6: si divide invece di moltiplicare.\nC) 4 è il valore in ampere-ora: manca la conversione delle ore in secondi.\nD) 240 000 = 4000 · 60: si convertono le ore in minuti lasciando i milliampere.\nE) 4000 è il valore numerico in mAh, senza alcuna conversione."
+    },
+    {
+      "id": "es-008",
+      "numero": 8,
+      "unita": "u2",
+      "tipo": "completamento",
+      "argomento": "Attrito dinamico e compressione di una molla",
+      "testo": "Un corpo di massa 2 kg scivola su un piano orizzontale liscio alla velocità di 6 m/s. Successivamente attraversa un tratto orizzontale ruvido lungo 2 m, caratterizzato da un coefficiente di attrito dinamico pari a 0,5. Terminato il tratto ruvido, il piano torna a essere liscio e il corpo urta una molla ideale posta in orizzontale, avente costante elastica k = 800 N/m. Assumendo g = 10 m/s², la massima compressione della molla è pari a …… metri.",
+      "accettate": [
+        "0,2",
+        "0,20"
+      ],
+      "spiegazione": "Energia cinetica iniziale ½ · 2 · 6² = 36 J. L'attrito dissipa μ · m · g · d = 0,5 · 2 · 10 · 2 = 20 J, ne restano 16 J. ½ · 800 · x² = 16, x² = 0,04, x = 0,2 m."
+    },
+    {
+      "id": "es-011",
+      "numero": 11,
+      "unita": "u5",
+      "tipo": "completamento",
+      "argomento": "Calorimetria con fusione del ghiaccio",
+      "testo": "In un calorimetro ideale (capacità termica trascurabile) contenente 300 g di acqua a 40 °C, viene immerso un cubetto di ghiaccio di massa m inizialmente a −20 °C. Raggiunto l'equilibrio termico, si osserva che tutto il ghiaccio si è sciolto e la temperatura finale del sistema è di 10 °C. Considerando il calore specifico dell'acqua c_a = 1 cal/(g °C), il calore specifico del ghiaccio c_g = 0,5 cal/(g °C) e il calore latente di fusione del ghiaccio λ_f = 80 cal/g, il valore della massa m è pari a …… grammi.",
+      "accettate": [
+        "90"
+      ],
+      "spiegazione": "Calore ceduto dall'acqua: 300 · 1 · (40 − 10) = 9000 cal. Calore assorbito dal ghiaccio, per grammo: riscaldamento da −20 a 0 °C, 0,5 · 20 = 10 cal; fusione, 80 cal; riscaldamento dell'acqua di fusione da 0 a 10 °C, 1 · 10 = 10 cal. In tutto 100 cal/g, quindi m = 9000/100 = 90 g.\n\nDimenticare uno dei tre passaggi, di solito l'ultimo, è l'errore più frequente."
+    },
+    {
+      "id": "es-012",
+      "numero": 12,
+      "unita": "u5",
+      "tipo": "completamento",
+      "argomento": "Entropia dell'universo in un ciclo",
+      "testo": "Una macchina termica reale esegue un ciclo termodinamico operando tra due serbatoi termici ideali: uno caldo a temperatura di 600 K e uno freddo a temperatura di 300 K. Durante un singolo ciclo, la macchina compie un lavoro meccanico di 600 J e cede al serbatoio freddo un calore pari a 1200 J. La variazione totale di entropia dell'universo (macchina + serbatoi) al termine di un ciclo è pari a …… J/K.",
+      "accettate": [
+        "1",
+        "1,0"
+      ],
+      "spiegazione": "Calore assorbito dal serbatoio caldo: Q = L + Q(freddo) = 600 + 1200 = 1800 J. La macchina torna allo stato iniziale e la sua entropia non cambia; il serbatoio caldo perde 1800/600 = 3 J/K, quello freddo guadagna 1200/300 = 4 J/K. Totale +1 J/K: è positivo, come deve essere per una macchina reale, irreversibile."
+    },
+    {
+      "id": "es-015",
+      "numero": 15,
+      "unita": "u1",
+      "tipo": "multipla",
+      "argomento": "Unità di misura di una pendenza",
+      "testo": "In un piano cartesiano si rappresenta l'energia E immagazzinata in una molla ideale di costante elastica k in funzione dell'allungamento x. L'unità di misura della pendenza della curva Energia-allungamento è:",
+      "opzioni": [
+        "J · m",
+        "J⁻¹ · m",
+        "J",
+        "N · m⁻¹",
+        "N"
+      ],
+      "corretta": 4,
+      "spiegazione": "La pendenza è il rapporto fra una variazione di energia e una variazione di lunghezza: J/m, cioè N. Per la molla, E = ½kx² e la pendenza in un punto vale kx, che è proprio una forza.\n\nA) Moltiplica invece di dividere.\nB) È il rapporto rovesciato, lunghezza su energia.\nC) Il joule è l'unità della grandezza in ordinata, non della pendenza.\nD) N/m è l'unità della costante elastica k: sarebbe la pendenza del grafico forza-allungamento, non di quello energia-allungamento."
+    },
+    {
+      "id": "es-016",
+      "numero": 16,
+      "unita": "u1",
+      "tipo": "completamento",
+      "argomento": "Conversione di un ritmo in velocità",
+      "testo": "L'orologio da corsa di Maria indica che nel suo ultimo allenamento il ritmo medio di corsa è stato pari a 4 min/km. La velocità media corrispondente, espressa in unità fondamentali del Sistema Internazionale, è …… m/s.",
+      "accettate": [
+        "4,17",
+        "4,2",
+        "4,167"
+      ],
+      "spiegazione": "Il ritmo è un tempo per unità di lunghezza: 4 min, cioè 240 s, per 1000 m. La velocità è l'inverso: 1000/240 ≈ 4,17 m/s, pari a 15 km/h."
+    },
+    {
+      "id": "es-022",
+      "numero": 22,
+      "unita": "u2",
+      "tipo": "completamento",
+      "argomento": "Centro di massa di una figura composta",
+      "testo": "Tre piastrelle quadrate identiche, ciascuna di lato 0,30 m, formano una figura a L. Una piastrella occupa l'angolo inferiore sinistro, la seconda è subito alla sua destra e la terza è subito sopra la prima. L'origine si trova nell'angolo inferiore sinistro della figura e l'asse x è diretto verso destra. La coordinata x del centro di massa della figura è …… m. (Indica il valore richiesto in forma decimale con due cifre dopo la virgola.)",
+      "accettate": [
+        "0,25"
+      ],
+      "spiegazione": "Ogni piastrella ha il centro di massa nel suo centro: x = 0,15 m per la prima e per la terza, 0,45 m per la seconda. Con masse uguali: x(cm) = (0,15 + 0,45 + 0,15)/3 = 0,25 m."
+    },
+    {
+      "id": "es-023",
+      "numero": 23,
+      "unita": "u2",
+      "tipo": "completamento",
+      "argomento": "Lancio verticale con resistenza dell'aria",
+      "testo": "Una pallina di massa 0,20 kg viene lanciata verticalmente verso l'alto con velocità iniziale di modulo 6,0 m/s. Durante la salita fino al punto più alto, la resistenza dell'aria compie un lavoro pari a −1,6 J. Usa g = 10 m/s². L'altezza massima raggiunta rispetto al punto di lancio è …… m. (Indica il valore richiesto in forma decimale con una cifra dopo la virgola.)",
+      "accettate": [
+        "1,0",
+        "1"
+      ],
+      "spiegazione": "Energia cinetica iniziale ½ · 0,20 · 6,0² = 3,6 J. L'aria ne sottrae 1,6, i restanti 2,0 J diventano energia potenziale: m · g · h = 2,0, h = 2,0/(0,20 · 10) = 1,0 m. Senza resistenza la pallina salirebbe a 1,8 m."
+    },
+    {
+      "id": "es-025",
+      "numero": 25,
+      "unita": "u1",
+      "tipo": "completamento",
+      "argomento": "Vettori perpendicolari",
+      "testo": "Sono dati due vettori del piano: u = (2; 3) e v = (a; −4). Affinché i due vettori siano perpendicolari, il valore di a deve essere pari a ……",
+      "accettate": [
+        "6"
+      ],
+      "spiegazione": "Due vettori sono perpendicolari quando il loro prodotto scalare è nullo: 2 · a + 3 · (−4) = 0, quindi a = 6."
+    },
+    {
+      "id": "es-026",
+      "numero": 26,
+      "unita": "u1",
+      "tipo": "completamento",
+      "argomento": "Analisi dimensionale degli argomenti trigonometrici",
+      "testo": "L'altezza h di una colonna liquida evolve nel tempo secondo la relazione h(t) = h₀ · [sin(At) + cos(Bt²)], dove h₀ ha le dimensioni di una lunghezza e t di un tempo. L'unità di misura nel Sistema Internazionale del rapporto A/B è il ……",
+      "accettate": [
+        "secondo",
+        "s",
+        "secondi"
+      ],
+      "spiegazione": "L'argomento di seno e coseno deve essere un numero puro. At adimensionale richiede A in s⁻¹; Bt² adimensionale richiede B in s⁻². Il rapporto A/B ha quindi unità s⁻¹/s⁻² = s."
+    },
+    {
+      "id": "es-030",
+      "numero": 30,
+      "unita": "u5",
+      "tipo": "completamento",
+      "argomento": "Conduzione",
+      "testo": "Il processo di trasferimento del calore attraverso un materiale solido senza trasporto macroscopico di materia si chiama ……",
+      "accettate": [
+        "conduzione"
+      ],
+      "spiegazione": "Nella conduzione l'energia passa da particella a particella per urti e vibrazioni, senza spostamento di materia. La convezione richiede invece un fluido in movimento, l'irraggiamento avviene per onde elettromagnetiche anche nel vuoto."
+    },
+    {
+      "id": "es-032",
+      "numero": 32,
+      "unita": "u6",
+      "tipo": "completamento",
+      "argomento": "Corrente con resistenze in serie e in parallelo",
+      "testo": "Due resistenze identiche vengono collegate a un generatore ideale in due configurazioni diverse: nella prima sono in serie, nella seconda sono in parallelo. La differenza di potenziale del generatore è la stessa nei due casi. La corrente totale erogata dal generatore nella configurazione in serie è …… rispetto a quella erogata nella configurazione in parallelo. (Indica uno dei simboli matematici ammessi nelle linee guida per la compilazione.)",
+      "accettate": [
+        "<",
+        "inferiore"
+      ],
+      "spiegazione": "In serie la resistenza equivalente è 2R, in parallelo R/2. Con la stessa tensione la corrente è V/(2R) nel primo caso e 2V/R nel secondo: quella in serie è quattro volte minore.\n\nIl testo chiede il simbolo «<»; l'app accetta anche la parola «minore»."
+    },
+    {
+      "id": "es-033",
+      "numero": 33,
+      "unita": "u7",
+      "tipo": "completamento",
+      "argomento": "Effetto fotoelettrico e lunghezza d'onda di soglia",
+      "testo": "Un fascio laser con lunghezza d'onda λ = 310 nm incide sulla superficie di un metallo, causando l'emissione di fotoelettroni con un'energia cinetica massima di 1,5 eV. Il metallo viene successivamente sostituito con un altro materiale che possiede un lavoro di estrazione esattamente doppio rispetto al primo. La massima lunghezza d'onda della radiazione, in nm, capace di innescare l'effetto fotoelettrico in questo secondo materiale (assumendo hc = 1240 eV · nm) è pari a ……",
+      "accettate": [
+        "248"
+      ],
+      "spiegazione": "Energia del fotone: 1240/310 = 4,0 eV. Lavoro di estrazione del primo metallo: 4,0 − 1,5 = 2,5 eV; del secondo: 5,0 eV. La lunghezza d'onda massima è quella del fotone che ha esattamente quell'energia: 1240/5,0 = 248 nm.\n\nRaddoppiare il lavoro di estrazione dimezza la lunghezza d'onda di soglia, non quella del laser usato."
+    },
+    {
+      "id": "es-038",
+      "numero": 38,
+      "unita": "u5",
+      "tipo": "completamento",
+      "argomento": "Espansione adiabatica che solleva una massa",
+      "testo": "Un campione di gas ideale si espande in un cilindro termicamente isolato e chiuso da un pistone su cui è appoggiata una massa di 3,0 kg. Il pistone separa il gas da una camera a vuoto e solleva lentamente la massa di 0,60 m. Per il campione, la capacità termica a volume costante vale C_V = 24 J/K. Usa g = 10 m/s². Attriti e variazioni di energia cinetica sono trascurabili. La variazione di temperatura del gas è …… K. (Indica il valore richiesto in forma decimale con due cifre dopo la virgola.)",
+      "accettate": [
+        "-0,75"
+      ],
+      "spiegazione": "Dall'altra parte del pistone c'è il vuoto: il gas compie lavoro solo per sollevare la massa, m · g · h = 3,0 · 10 · 0,60 = 18 J. Il cilindro è isolato, Q = 0, quindi ΔU = −18 J. Per un gas ideale ΔU = C_V · ΔT: ΔT = −18/24 = −0,75 K.\n\nIl segno meno conta: espandendosi senza ricevere calore il gas si raffredda."
+    },
+    {
+      "id": "es-040",
+      "numero": 40,
+      "unita": "u5",
+      "tipo": "completamento",
+      "argomento": "Compressione di un gas: primo principio",
+      "testo": "Un gas ideale contenuto in un cilindro chiuso con un pistone è compresso lentamente da una massa di 5,0 kg che scende collegata al pistone. Il pistone separa il gas da una camera a vuoto. Durante la compressione il gas cede 10 J di calore e la sua temperatura aumenta di 3,0 K. Per il campione, la capacità termica a volume costante è C_V = 30 J/K. Usa g = 10 m/s². Attriti e variazioni di energia cinetica sono trascurabili. La distanza verticale percorsa dalla massa è …… m. (Indica il valore richiesto in forma decimale con una cifra dopo la virgola.)",
+      "accettate": [
+        "2,0",
+        "2"
+      ],
+      "spiegazione": "ΔU = C_V · ΔT = 30 · 3,0 = 90 J. Il gas cede 10 J, quindi il lavoro fatto sul gas è 90 + 10 = 100 J. Questo lavoro lo fornisce la massa che scende: m · g · h = 100, h = 100/(5,0 · 10) = 2,0 m.\n\nChi dimentica il calore ceduto ottiene 1,8 m."
+    },
+    {
+      "id": "es-049",
+      "numero": 49,
+      "unita": "u4",
+      "tipo": "completamento",
+      "argomento": "Onde longitudinali",
+      "testo": "L'onda in cui le particelle del mezzo oscillano parallelamente alla direzione di propagazione si dice ……",
+      "accettate": [
+        "longitudinale"
+      ],
+      "spiegazione": "Nelle onde longitudinali, come il suono nell'aria, il mezzo si comprime e si rarefà lungo la direzione di propagazione. Nelle onde trasversali, come quelle di una corda, le particelle oscillano perpendicolarmente a essa."
+    },
+    {
+      "id": "es-051",
+      "numero": 51,
+      "unita": "u6",
+      "tipo": "completamento",
+      "argomento": "Forza magnetica su un filo percorso da corrente",
+      "testo": "Un conduttore lungo 6 m è percorso da una corrente di intensità 4 A. Esso si trova all'interno di un campo magnetico non uniforme che ha una componente orizzontale di intensità pari a 3 T e una componente verticale di intensità pari a 4 T. Se il conduttore forma un angolo di 30° con la componente orizzontale del campo e un angolo di 60° con la componente verticale, la forza che il campo magnetico esercita sul conduttore sarà pari a …… N.",
+      "accettate": [
+        "47",
+        "47,1",
+        "47,14"
+      ],
+      "spiegazione": "Il campo totale vale √(3² + 4²) = 5 T e forma con l'orizzontale un angolo di circa 53,1°; il filo, a 30° dall'orizzontale nello stesso piano, forma con il campo un angolo di circa 23,1°. F = I · L · B · sin θ = 4 · 6 · 5 · sin 23,1° ≈ 47 N. Allo stesso risultato si arriva componente per componente: 4 · 6 · 4 · sin 60° − 4 · 6 · 3 · sin 30° ≈ 83,1 − 36 = 47,1 N, perché le due forze hanno versi opposti.\n\nNota: il testo parla di campo non uniforme. Il calcolo presuppone che le componenti indicate valgano lungo tutto il filo; a rigore, senza sapere come varia il campo, la forza non sarebbe determinabile."
+    },
+    {
+      "id": "es-054",
+      "numero": 54,
+      "unita": "u2",
+      "tipo": "completamento",
+      "argomento": "Lancio verticale verso il basso",
+      "testo": "Un libro viene lanciato verticalmente verso il basso da una finestra posta a h = 10 m dal suolo. Muovendosi con accelerazione 10 m/s², tocca il suolo dopo 1 s. Con che velocità è stato lanciato? ……",
+      "accettate": [
+        "5",
+        "5,0"
+      ],
+      "spiegazione": "Legge oraria del moto uniformemente accelerato: h = v₀ · t + ½ · g · t². 10 = v₀ · 1 + ½ · 10 · 1², quindi v₀ = 5 m/s verso il basso.\n\nNota: nella fonte il quesito era a risposta multipla, con le opzioni 20, 23, 25, 27 e 9,2 m/s: nessuna è corretta. Qui è trasformato in completamento con la risposta esatta."
+    },
+    {
+      "id": "es-061",
+      "numero": 61,
+      "unita": "u1",
+      "tipo": "completamento",
+      "argomento": "Notazione scientifica",
+      "testo": "La notazione scientifica è un sistema per esprimere numeri molto grandi o molto piccoli come il prodotto di un numero compreso tra 1 e 10 e una …… di dieci.",
+      "accettate": [
+        "potenza"
+      ],
+      "spiegazione": "Un numero in notazione scientifica è scritto come a · 10ⁿ, con 1 ≤ a < 10 e n intero: 3 200 000 = 3,2 · 10⁶, 0,00045 = 4,5 · 10⁻⁴."
+    },
+    {
+      "id": "es-062",
+      "numero": 62,
+      "unita": "u1",
+      "tipo": "completamento",
+      "argomento": "Conversione di unità di tempo",
+      "testo": "Se un intervallo di tempo è pari a 2,28 h, il valore equivalente è 2 h 16 min …… s.",
+      "accettate": [
+        "48"
+      ],
+      "spiegazione": "La parte decimale 0,28 h vale 0,28 · 60 = 16,8 min: 16 minuti e 0,8 · 60 = 48 secondi.\n\nL'errore tipico è leggere 2,28 h come 2 ore e 28 minuti: la parte decimale di un'ora non è in sessantesimi."
+    },
+    {
+      "id": "es-063",
+      "numero": 63,
+      "unita": "u2",
+      "tipo": "completamento",
+      "argomento": "Moto curvilineo vario",
+      "testo": "In un sistema di riferimento inerziale, il termine che descrive il movimento di un corpo che si sposta lungo una traiettoria curva, con velocità che cambia sia in modulo che in direzione è ……",
+      "accettate": [
+        "moto curvilineo non uniforme",
+        "curvilineo non uniforme",
+        "curvilineo vario",
+        "moto curvilineo vario"
+      ],
+      "spiegazione": "Una traiettoria curva qualunque, percorsa con velocità di modulo variabile, è un moto curvilineo non uniforme: l'accelerazione ha sia una componente tangenziale, che cambia il modulo, sia una centripeta, che cambia la direzione.\n\nNota: nella fonte era scritto a mano «circolare», che non è corretto: la traiettoria non deve essere per forza una circonferenza, e la risposta ufficiale non è visibile."
+    },
+    {
+      "id": "es-064",
+      "numero": 64,
+      "unita": "u4",
+      "tipo": "completamento",
+      "argomento": "Energia del moto armonico",
+      "testo": "Nel moto armonico semplice, la frequenza di oscillazione f dipende dalla costante elastica e dalla massa dell'oggetto, mentre l'energia totale dipende dalla costante elastica e dall'…… dell'oscillazione.",
+      "accettate": [
+        "ampiezza"
+      ],
+      "spiegazione": "L'energia totale dell'oscillatore è E = ½ · k · A², con A ampiezza: nel punto di massima elongazione è tutta energia potenziale elastica. La frequenza, f = (1/2π)√(k/m), non dipende invece dall'ampiezza."
+    },
+    {
+      "id": "es-065",
+      "numero": 65,
+      "unita": "u2",
+      "tipo": "completamento",
+      "argomento": "Teorema dell'impulso",
+      "testo": "Il teorema dell'impulso afferma che l'impulso totale J esercitato su un oggetto da una forza media F durante un intervallo di tempo Δt è uguale alla variazione del momento lineare dell'oggetto. In altre parole, l'impulso trasmesso all'oggetto provoca un cambiamento nella sua ……",
+      "accettate": [
+        "quantità di moto",
+        "momento lineare",
+        "velocità"
+      ],
+      "spiegazione": "J = F · Δt = Δp: l'impulso è la variazione della quantità di moto. Se la massa è costante, Δp = m · Δv, e cambiare la quantità di moto significa cambiare la velocità.\n\nNota: nella fonte la risposta scritta a mano era «velocità», senza correzione ufficiale visibile. La grandezza a cui il teorema si riferisce direttamente è la quantità di moto; sono accettate entrambe."
+    },
+    {
+      "id": "es-068",
+      "numero": 68,
+      "unita": "u7",
+      "tipo": "completamento",
+      "argomento": "Esperimento di Young",
+      "testo": "Nell'esperimento di Young, l'interferenza delle onde luminose attraverso due fessure produce uno schema di frange. La distanza tra le frange di interferenza è influenzata dalla lunghezza d'onda della luce, dalla distanza tra le fessure e dalla distanza dallo schermo. L'esperimento evidenzia la natura ondulatoria della luce e il fenomeno chiamato ……",
+      "accettate": [
+        "interferenza",
+        "diffrazione"
+      ],
+      "spiegazione": "Le frange dell'esperimento di Young nascono dalla sovrapposizione delle onde che escono dalle due fessure: zone chiare dove arrivano in fase, scure dove arrivano in opposizione. Il fenomeno è l'interferenza; la diffrazione attraverso ciascuna fessura è ciò che permette alle due onde di allargarsi e sovrapporsi.\n\nNota: la fonte riporta «diffrazione». Il termine più preciso è «interferenza», che il testo stesso nomina nella prima frase; sono accettati entrambi."
+    },
+    {
+      "id": "es-077",
+      "numero": 77,
+      "unita": "u2",
+      "tipo": "completamento",
+      "argomento": "Potenza media di due motori",
+      "testo": "Due motori sollevano lo stesso carico alla stessa altezza. Il motore A impiega 12 s. Il motore B impiega 6 s. Il rapporto fra la potenza media del motore B e quella del motore A è ……",
+      "accettate": [
+        "2"
+      ],
+      "spiegazione": "Il lavoro, m · g · h, è lo stesso per entrambi; la potenza media è lavoro diviso tempo. P(B)/P(A) = t(A)/t(B) = 12/6 = 2."
+    },
+    {
+      "id": "es-078",
+      "numero": 78,
+      "unita": "u3",
+      "tipo": "completamento",
+      "argomento": "Legge di Poiseuille e viscosità",
+      "testo": "Due capillari cilindrici indipendenti hanno la stessa lunghezza e sono sottoposti alla stessa differenza di pressione. Nel capillare B il raggio interno è maggiore che nel capillare A. Le portate misurate nei due capillari sono uguali e in entrambi il moto è laminare. La viscosità del liquido nel capillare B, rispetto a quella nel capillare A, è necessariamente ……",
+      "accettate": [
+        "maggiore",
+        "superiore"
+      ],
+      "spiegazione": "Per la legge di Poiseuille Q = π · r⁴ · Δp/(8 · η · L). Con Q, Δp e L uguali, il rapporto r⁴/η deve essere lo stesso: se il raggio di B è maggiore, anche la sua viscosità deve esserlo."
+    },
+    {
+      "id": "es-079",
+      "numero": 79,
+      "unita": "u5",
+      "tipo": "completamento",
+      "argomento": "Trasformazione isobara",
+      "testo": "Una sacca flessibile contiene una quantità fissa di gas perfetto e resta alla stessa pressione esterna. La temperatura passa da +20 °C a −20 °C. La sacca rimane integra e il gas resta in equilibrio nelle due condizioni. Rispetto al valore iniziale, il volume finale della sacca è ……",
+      "accettate": [
+        "minore",
+        "inferiore"
+      ],
+      "spiegazione": "A pressione costante il volume è proporzionale alla temperatura assoluta: passa da 293 K a 253 K, quindi diminuisce di circa il 14%.\n\nIl rapporto va fatto in kelvin: in gradi Celsius si otterrebbe un volume negativo."
+    },
+    {
+      "id": "es-080",
+      "numero": 80,
+      "unita": "u3",
+      "tipo": "completamento",
+      "argomento": "Tensione superficiale",
+      "testo": "Un piccolo dischetto circolare di raggio 4,0 mm viene appoggiato con cautela sulla superficie dell'acqua. La linea di contatto tra acqua e dischetto coincide con la circonferenza del dischetto. Nel limite di massimo sostegno la tensione superficiale contribuisce interamente verso l'alto. La tensione superficiale dell'acqua vale 0,070 N/m. Trascura la spinta di Archimede e usa g = 10 m/s² e π = 3. La massa massima del dischetto sostenibile dalla sola tensione superficiale è …… mg. (Indica il valore richiesto in forma intera.)",
+      "accettate": [
+        "168"
+      ],
+      "spiegazione": "La tensione superficiale agisce lungo la linea di contatto, lunga 2πr = 2 · 3 · 0,0040 = 0,024 m: F = 0,070 · 0,024 = 1,68 · 10⁻³ N. La massa sostenibile è F/g = 1,68 · 10⁻⁴ kg = 168 mg.\n\nL'errore tipico è moltiplicare per l'area del dischetto invece che per il suo contorno."
+    },
+    {
+      "id": "es-083",
+      "numero": 83,
+      "unita": "u1",
+      "tipo": "completamento",
+      "argomento": "Somma di spostamenti e cifre significative",
+      "testo": "Un piccolo robot si muove su una superficie piana compiendo tre spostamenti in sequenza: prima si sposta di 12,0 cm verso Nord, poi di 50,0 mm verso Est e infine di 0,240 m verso Sud. Il modulo del vettore spostamento totale risultante, espresso con tre cifre significative, è pari a …… cm.",
+      "accettate": [
+        "13,0"
+      ],
+      "spiegazione": "Tutto in centimetri: 12,0 verso Nord, 5,00 verso Est, 24,0 verso Sud. Lo spostamento netto è 12,0 cm verso Sud e 5,00 cm verso Est: √(12,0² + 5,00²) = √169 = 13,0 cm."
+    },
+    {
+      "id": "es-089",
+      "numero": 89,
+      "unita": "u3",
+      "tipo": "completamento",
+      "argomento": "Galleggiamento fra due liquidi",
+      "testo": "Un cilindro omogeneo di altezza 20 cm viene inserito in un recipiente contenente due liquidi immiscibili: acqua (densità 1000 kg/m³) e uno strato superficiale di olio (densità 800 kg/m³) sufficientemente profondo. All'equilibrio, il cilindro si posiziona all'interfaccia tra i due liquidi mantenendo l'asse verticale ed è completamente sommerso, senza sporgere in aria. Sapendo che la densità del materiale del cilindro è di 860 kg/m³, i centimetri della sua altezza immersi nell'acqua sono ……",
+      "accettate": [
+        "6"
+      ],
+      "spiegazione": "All'equilibrio il peso eguaglia la somma delle spinte dei due liquidi. Per unità di area di base: 860 · 20 = 1000 · x + 800 · (20 − x), cioè 17 200 = 16 000 + 200x, x = 6 cm in acqua e 14 cm nell'olio."
+    },
+    {
+      "id": "es-090",
+      "numero": 90,
+      "unita": "u3",
+      "tipo": "completamento",
+      "argomento": "Manometro a U e pressione atmosferica",
+      "testo": "Un manometro a tubo a U, contenente un liquido con densità pari a 2500 kg/m³, ha un'estremità collegata a un serbatoio sigillato contenente un gas ideale e l'altra estremità aperta. Inizialmente, la pressione atmosferica è di 100 kPa e il livello del liquido nel ramo aperto all'atmosfera è di 40 cm più alto rispetto al livello nel ramo collegato al serbatoio. Successivamente, la pressione atmosferica scende a 95 kPa, mentre la pressione del gas all'interno del serbatoio rimane rigorosamente costante. Assumendo un'accelerazione di gravità g = 10 m/s², il nuovo dislivello del liquido tra i due rami del manometro è pari a …… cm.",
+      "accettate": [
+        "60"
+      ],
+      "spiegazione": "Il liquido più alto nel ramo aperto indica che il gas spinge più dell'atmosfera: p(gas) = 100 000 + 2500 · 10 · 0,40 = 110 000 Pa. Con l'atmosfera a 95 kPa la differenza diventa 15 000 Pa, che corrisponde a un dislivello 15 000/(2500 · 10) = 0,60 m = 60 cm."
+    },
+    {
+      "id": "es-094",
+      "numero": 94,
+      "unita": "u3",
+      "tipo": "multipla",
+      "argomento": "Spinta su un pallone a idrogeno",
+      "testo": "Un pallone sonda del volume di 1 m³ viene riempito di gas idrogeno. Assumendo la densità dell'aria pari a 1,25 kg/m³ e supponendo trascurabile la forza peso del pallone sonda (l'idrogeno è 15 volte più leggero dell'aria), qual è il minimo valore di una massa m necessaria per ancorare il pallone al terreno?",
+      "opzioni": [
+        "1,25 kg",
+        "9,81 kg",
+        "125 g",
+        "981 g",
+        "490 g"
+      ],
+      "corretta": 0,
+      "spiegazione": "La spinta di Archimede è il peso dell'aria spostata, 1,25 kg/m³ · 1 m³ · g. Trascurando il peso del pallone, per trattenerlo serve una massa che pesi altrettanto: 1,25 kg.\n\nB) 9,81 è il valore di g, scambiato per una massa.\nC) 125 g è dieci volte meno: un errore nella conversione fra kilogrammi e grammi.\nD) 981 g non deriva dai dati del problema.\nE) 490 g non deriva dai dati del problema.\n\nNota: tenendo conto della massa dell'idrogeno, 1,25/15 ≈ 0,083 kg, la massa minima sarebbe circa 1,17 kg, che non è fra le opzioni. La risposta attesa trascura il peso di tutto il contenuto del pallone."
+    },
+    {
+      "id": "es-095",
+      "numero": 95,
+      "unita": "u3",
+      "tipo": "completamento",
+      "argomento": "Fluidi newtoniani",
+      "testo": "Per un fluido newtoniano, la relazione tra sforzo di taglio e gradiente di velocità è ……",
+      "accettate": [
+        "lineare"
+      ],
+      "spiegazione": "Nei fluidi newtoniani lo sforzo di taglio è proporzionale al gradiente di velocità, τ = η · dv/dy, con la viscosità η costante. Acqua e aria sono newtoniane; il sangue lo è solo in parte."
+    },
+    {
+      "id": "es-096",
+      "numero": 96,
+      "unita": "u1",
+      "tipo": "completamento",
+      "argomento": "Spostamento in tre tratti",
+      "testo": "Un drone per consegne mediche si sposta in linea d'aria su un piano orizzontale compiendo tre tratti successivi a velocità costante. Nel primo tratto viaggia verso Nord a 72 km/h per 16 minuti e 40 secondi. Successivamente, vira verso Est mantenendo una velocità di 15 m/s per lo stesso intervallo di tempo. Infine, procede verso Sud a 1,2 km/min per 10 minuti. Il modulo del vettore spostamento totale del drone rispetto al punto di partenza, espresso in chilometri, è pari a ……",
+      "accettate": [
+        "17"
+      ],
+      "spiegazione": "16 min 40 s = 1000 s. Primo tratto: 72 km/h = 20 m/s, 20 km verso Nord. Secondo: 15 m/s per 1000 s, 15 km verso Est. Terzo: 1,2 km/min per 10 min, 12 km verso Sud. Netto: 8 km verso Nord e 15 km verso Est, √(8² + 15²) = 17 km."
+    },
+    {
+      "id": "es-098",
+      "numero": 98,
+      "unita": "u3",
+      "tipo": "completamento",
+      "argomento": "Sollevatore idraulico con pistoni a quote diverse",
+      "testo": "Un sollevatore idraulico è costituito da due pistoni di area A₁ = 50 cm² e A₂ = 1000 cm², che chiudono un circuito contenente un olio incomprimibile di densità ρ = 800 kg/m³. Sul pistone più grande è appoggiata un'automobile di massa M = 1200 kg. Il sistema è in equilibrio statico e il pistone più grande si trova a una quota più alta di 2,5 m rispetto al pistone più piccolo. Trascurando la massa dei due pistoni, la massa m che deve essere posizionata sul pistone più piccolo per mantenere l'equilibrio è pari a …… kg.",
+      "accettate": [
+        "70"
+      ],
+      "spiegazione": "Sotto il pistone grande la pressione è M · g/A₂ = 12 000/0,1 = 120 000 Pa. Il pistone piccolo sta 2,5 m più in basso, dove per la legge di Stevino la pressione è maggiore di ρ · g · h = 800 · 10 · 2,5 = 20 000 Pa: 140 000 Pa. Quindi m = 140 000 · 0,0050/10 = 70 kg.\n\nSenza il dislivello si otterrebbero 60 kg."
+    },
+    {
+      "id": "es-101",
+      "numero": 101,
+      "unita": "u6",
+      "tipo": "multipla",
+      "argomento": "Induzione elettrostatica",
+      "testo": "Una sfera conduttrice di raggio 2 cm, inizialmente neutra, si trova a 6 cm da una carica puntiforme positiva Q = 4 · 10⁻⁸ C. Qual è il valore della carica totale indotta sulla superficie della sfera dal punto di vista elettrostatico?",
+      "opzioni": [
+        "−2 · 10⁻⁸ C",
+        "2 · 10⁻⁸ C",
+        "0 C",
+        "−4 · 10⁻⁸ C",
+        "4 · 10⁻⁸ C"
+      ],
+      "corretta": 2,
+      "spiegazione": "La carica esterna sposta gli elettroni liberi della sfera: il lato vicino si carica negativamente, quello lontano positivamente. Ma la sfera è isolata e nessuna carica entra o esce: la carica totale resta zero.\n\nA) e B) Sono valori arbitrari, metà di Q: la carica indotta sui due lati non ha questo valore e comunque si annulla nel totale.\nD) È la carica che comparirebbe se la sfera circondasse completamente Q, come in un guscio, e solo sulla superficie interna.\nE) Una sfera isolata non può acquistare carica senza contatto."
+    },
+    {
+      "id": "es-103",
+      "numero": 103,
+      "unita": "u3",
+      "tipo": "multipla",
+      "argomento": "Zavorra di un sottomarino",
+      "testo": "Un piccolo sottomarino autonomo per il monitoraggio ambientale ha una massa totale di 500 g e un volume di 505 cm³. Viene immerso in una vasca di acqua dolce (densità ≈ 1,00 g/cm³). Per farlo affondare, quale volume minimo di acqua deve essere pompato all'interno della sua zavorra?",
+      "opzioni": [
+        "Non è necessario aggiungere acqua, affonda già",
+        "505 cm³",
+        "500 cm³",
+        "0,5 cm³",
+        "5 cm³"
+      ],
+      "corretta": 4,
+      "spiegazione": "Completamente immerso il sottomarino sposta 505 g d'acqua ma pesa 500 g: galleggia. Perché il suo peso uguagli la spinta servono 5 g in più, cioè 5 cm³ d'acqua nella zavorra.\n\nA) Con densità media 500/505 < 1 g/cm³ il sottomarino galleggia.\nB) 505 cm³ è il volume del sottomarino, non l'eccesso di spinta.\nC) 500 cm³ confonde la massa del sottomarino con il volume da aggiungere.\nD) 0,5 cm³ sbaglia di un fattore 10.\n\nNota: con esattamente 5 cm³ il sottomarino è in equilibrio; per scendere serve qualcosa in più. La risposta attesa è il valore di soglia."
+    },
+    {
+      "id": "es-105",
+      "numero": 105,
+      "unita": "u2",
+      "tipo": "multipla",
+      "argomento": "Spostamento nel moto uniformemente accelerato",
+      "testo": "In un test su rotaia, la velocità di un carrello cresce in modo lineare da 2 m/s a 8 m/s in 3 s. Lo spostamento del carrello nei 3 s è:",
+      "opzioni": [
+        "6 m",
+        "12 m",
+        "2 m",
+        "24 m",
+        "15 m"
+      ],
+      "corretta": 4,
+      "spiegazione": "Se la velocità cresce linearmente, la velocità media è la media aritmetica: (2 + 8)/2 = 5 m/s. Spostamento: 5 · 3 = 15 m, cioè l'area del trapezio sotto il grafico velocità-tempo.\n\nA) 6 m usa la sola velocità iniziale: 2 · 3.\nB) 12 m non corrisponde all'area sotto il grafico velocità-tempo.\nC) 2 m è l'accelerazione scambiata per uno spostamento.\nD) 24 m usa la sola velocità finale: 8 · 3."
+    },
+    {
+      "id": "es-106",
+      "numero": 106,
+      "unita": "u3",
+      "tipo": "multipla",
+      "argomento": "Resistenze idrauliche in serie e in parallelo",
+      "testo": "Una rete idraulica è formata, nell'ordine e in serie, da un tratto di resistenza R, da due rami paralleli ciascuno di resistenza 4R e da un ultimo tratto di resistenza 2R. La differenza di pressione totale applicata alla rete è Δp. Si definisce Q₀ la portata che la stessa differenza di pressione produrrebbe in una rete costituita dalla sola resistenza R. Il rapporto tra la portata nella rete e Q₀ è:",
+      "opzioni": [
+        "0,50",
+        "0,20",
+        "0,80",
+        "0,25",
+        "0,33"
+      ],
+      "corretta": 1,
+      "spiegazione": "I due rami da 4R in parallelo equivalgono a 2R. In serie: R + 2R + 2R = 5R. Con la stessa Δp la portata è inversamente proporzionale alla resistenza: Q/Q₀ = R/5R = 0,20.\n\nA) 0,50 corrisponde a 2R: si considera solo il parallelo.\nC) 0,80 non deriva da alcuna combinazione dei tratti.\nD) 0,25 corrisponde a 4R: si dimentica il primo tratto (2R + 2R).\nE) 0,33 corrisponde a 3R: si trascura l'ultimo tratto."
+    },
+    {
+      "id": "es-107",
+      "numero": 107,
+      "unita": "u6",
+      "tipo": "completamento",
+      "argomento": "Legge di Coulomb e segno della carica",
+      "testo": "Una carica sorgente sconosciuta è fissata in un punto dello spazio. Una particella di prova di carica +3,0 nC si trova a 0,30 m dalla carica sorgente e risente di una forza elettrica attrattiva di modulo F = 2,4 · 10⁻⁶ N. Usa k = 9,0 · 10⁹ N · m²/C². La carica sorgente è …… nC. (Indica il valore richiesto in forma decimale con una cifra dopo la virgola.)",
+      "accettate": [
+        "-8,0"
+      ],
+      "spiegazione": "Dalla legge di Coulomb |q| = F · r²/(k · q₀) = 2,4 · 10⁻⁶ · 0,09/(9,0 · 10⁹ · 3,0 · 10⁻⁹) = 8,0 · 10⁻⁹ C. La forza è attrattiva e la carica di prova è positiva: la sorgente è negativa, −8,0 nC."
+    },
+    {
+      "id": "es-109",
+      "numero": 109,
+      "unita": "u2",
+      "tipo": "completamento",
+      "argomento": "Spostamento del centro di massa",
+      "testo": "Un'asta uniforme ha il centro di massa nel suo punto medio. Da una piccola zona dell'estremità destra viene rimossa una parte di materiale. Il resto dell'asta non cambia. Il nuovo centro di massa dell'asta si trova più ……",
+      "accettate": [
+        "a sinistra",
+        "verso sinistra",
+        "sinistra"
+      ],
+      "spiegazione": "Togliendo massa a destra, nella media pesata delle posizioni la parte sinistra conta di più: il centro di massa si sposta verso sinistra.\n\nNota: nella fonte la parte finale del testo e la risposta ufficiale non sono leggibili; la risposta è dedotta."
+    },
+    {
+      "id": "es-110",
+      "numero": 110,
+      "unita": "u5",
+      "tipo": "multipla",
+      "argomento": "Conduzione, convezione e irraggiamento",
+      "testo": "Un campione viene inserito in una camera e fissato al suo interno tramite dei supporti. Vengono poi condotte due prove mantenendo il campione a temperatura costante. Nella prima prova, condotta in aria, il campione disperde 45 W. Nella seconda prova invece, condotta nel vuoto, il campione disperde 30 W. In entrambe le prove, 10 W vengono dispersi per conduzione attraverso il supporto. Nella prova in aria, le potenze disperse rispettivamente per conduzione, convezione e irraggiamento sono:",
+      "opzioni": [
+        "10 W, 15 W, 20 W",
+        "20 W, 15 W, 10 W",
+        "10 W, 20 W, 15 W",
+        "15 W, 20 W, 10 W",
+        "15 W, 10 W, 20 W"
+      ],
+      "corretta": 0,
+      "spiegazione": "Nel vuoto non c'è convezione: i 30 W sono 10 di conduzione e 20 di irraggiamento. In aria si aggiunge la convezione: 45 − 30 = 15 W. Quindi 10, 15 e 20 W.\n\nB) Inverte conduzione e irraggiamento.\nC) Inverte convezione e irraggiamento: attribuisce alla convezione i 20 W persi anche nel vuoto, dove la convezione non può esserci.\nD) La conduzione è data dal testo: 10 W, non 15.\nE) La conduzione è data dal testo, 10 W e non 15; inoltre conduzione e irraggiamento darebbero 15 + 20 = 35 W nel vuoto, invece dei 30 W misurati."
+    },
+    {
+      "id": "es-111",
+      "numero": 111,
+      "unita": "u5",
+      "tipo": "multipla",
+      "argomento": "Interpretazione statistica del secondo principio",
+      "testo": "Un gas in equilibrio occupa uniformemente un recipiente diviso idealmente in due metà. Le molecole continuano a muoversi e a urtarsi secondo le leggi microscopiche. Si considera l'eventualità che, per una fluttuazione spontanea, quasi tutte si trovino nello stesso istante nella metà sinistra. Nell'interpretazione statistica del secondo principio, questa eventualità è:",
+      "opzioni": [
+        "Necessaria dopo un tempo sufficientemente lungo",
+        "Impossibile",
+        "Probabile tanto quanto la distribuzione uniforme",
+        "Estremamente improbabile",
+        "Frequente"
+      ],
+      "corretta": 3,
+      "spiegazione": "Ogni molecola ha probabilità ½ di stare a sinistra: per N molecole la probabilità che stiano tutte da una parte è (½)ᴺ, un numero astronomicamente piccolo per N dell'ordine di 10²³. Non è vietata, ma in pratica non si osserva: il secondo principio è una legge statistica.\n\nA) L'interpretazione statistica parla di probabilità, non di certezza: per un numero di molecole dell'ordine di 10²³ il tempo d'attesa supera di gran lunga l'età dell'universo, e l'evento non è da considerarsi necessario.\nB) Non è impossibile: le leggi microscopiche la permettono.\nC) La distribuzione uniforme corrisponde a un numero enormemente maggiore di microstati.\nE) È l'opposto: è una delle configurazioni più rare."
+    },
+    {
+      "id": "es-112",
+      "numero": 112,
+      "unita": "u5",
+      "tipo": "multipla",
+      "argomento": "Lavoro e calore su due percorsi",
+      "testo": "Due trasformazioni portano lo stesso gas dallo stato A allo stato B, con aumento di volume. Nel diagramma pressione-volume, il percorso 1 rimane a pressione maggiore del percorso 2 per tutti i volumi intermedi. Gli stati iniziali e finali sono gli stessi. Rispetto al percorso 2, nel percorso 1 il gas:",
+      "opzioni": [
+        "Compie più lavoro e assorbe meno calore",
+        "Compie lo stesso lavoro e assorbe lo stesso calore",
+        "Compie meno lavoro e assorbe più calore",
+        "Compie meno lavoro e assorbe meno calore",
+        "Compie più lavoro e assorbe più calore"
+      ],
+      "corretta": 4,
+      "spiegazione": "Il lavoro è l'area sotto la curva nel piano pressione-volume: a pressione maggiore per ogni volume, il percorso 1 compie più lavoro. ΔU è lo stesso, perché dipende solo dagli stati A e B; dal primo principio Q = ΔU + L, quindi anche il calore assorbito è maggiore.\n\nA) Con ΔU fissato, più lavoro richiede più calore, non meno.\nB) Lavoro e calore dipendono dal percorso; è ΔU a essere lo stesso.\nC) e D) Il percorso a pressione maggiore compie più lavoro, non meno."
+    },
+    {
+      "id": "es-113",
+      "numero": 113,
+      "unita": "u7",
+      "tipo": "multipla",
+      "argomento": "Attraversamento di una lastra assorbente",
+      "testo": "Un fascio elettromagnetico monocromatico si propaga nel vuoto, poi attraversa una lastra assorbente omogenea, e successivamente continua a propagarsi nel vuoto. Si trascurano eventuali perdite per riflessione alle superfici della lastra. Sapendo che il fascio trasmesso resta monocromatico, rispetto al fascio incidente questo ha:",
+      "opzioni": [
+        "Frequenza uguale, lunghezza d'onda minore e intensità uguale",
+        "Frequenza minore, lunghezza d'onda maggiore e intensità minore",
+        "Frequenza uguale, lunghezza d'onda uguale e intensità minore",
+        "Frequenza uguale, lunghezza d'onda maggiore e intensità maggiore",
+        "Frequenza maggiore, lunghezza d'onda minore e intensità minore"
+      ],
+      "corretta": 2,
+      "spiegazione": "La frequenza è fissata dalla sorgente e non cambia attraversando un mezzo. Tornato nel vuoto, il fascio ha di nuovo velocità c, quindi anche la stessa lunghezza d'onda di prima. L'assorbimento riduce l'intensità.\n\nA) La lunghezza d'onda è minore solo dentro la lastra; e l'intensità non può restare uguale dopo un assorbimento.\nB) L'assorbimento non cambia la frequenza: toglie fotoni, non energia ai singoli fotoni.\nD) Un mezzo assorbente non può aumentare l'intensità.\nE) La frequenza non aumenta."
+    },
+    {
+      "id": "es-114",
+      "numero": 114,
+      "unita": "u2",
+      "tipo": "multipla",
+      "argomento": "Lavoro contro la forza elastica",
+      "testo": "Un corpo è soggetto a una forza orizzontale variabile secondo la legge F = −kx, con k = 50 N/m. Mediante una forza esterna uguale e opposta a F il corpo viene spostato da x = 0 a x = 0,20 m. Il lavoro compiuto dalla forza esterna è:",
+      "opzioni": [
+        "10 J",
+        "0,5 J",
+        "2,0 J",
+        "5,0 J",
+        "1,0 J"
+      ],
+      "corretta": 4,
+      "spiegazione": "La forza esterna cresce linearmente da 0 a kx: il lavoro è l'area del triangolo sotto il grafico, ½ · k · x² = ½ · 50 · 0,20² = 1,0 J.\n\nA) 10 è k · x = 10 N, la forza finale, scambiata per un lavoro.\nB) 0,5 J è metà del valore corretto.\nC) 2,0 J = k · x²: dimentica il fattore ½.\nD) 5,0 J = ½ · k · x: dimentica di elevare x al quadrato."
+    },
+    {
+      "id": "es-115",
+      "numero": 115,
+      "unita": "u2",
+      "tipo": "multipla",
+      "argomento": "Attrito statico",
+      "testo": "Un blocco è fermo su un tavolo orizzontale mentre viene tirato con una forza orizzontale di modulo 4 N. La massima forza di attrito statico disponibile tra blocco e tavolo è 6 N. Il modulo della forza di attrito statico sul blocco è:",
+      "opzioni": [
+        "1,5 N",
+        "4 N",
+        "2 N",
+        "6 N",
+        "0 N"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il blocco è fermo, quindi la risultante è nulla: l'attrito statico vale esattamente quanto la forza applicata, 4 N, in verso opposto. 6 N è solo il valore massimo che l'attrito può raggiungere.\n\nA) 1,5 N è il rapporto 6/4, senza significato fisico.\nC) 2 N è la differenza 6 − 4.\nD) È l'errore più comune: confondere il valore massimo dell'attrito statico con quello effettivo.\nE) Senza attrito il blocco si muoverebbe sotto la spinta di 4 N."
+    },
+    {
+      "id": "es-116",
+      "numero": 116,
+      "unita": "u6",
+      "tipo": "multipla",
+      "argomento": "Energia di condensatori in serie",
+      "testo": "Un condensatore da 2,0 μF e uno da 8,0 μF sono collegati in serie e sono entrambi carichi. Il rapporto tra l'energia immagazzinata nel condensatore da 2,0 μF e quella immagazzinata nel condensatore da 8,0 μF è:",
+      "opzioni": [
+        "4",
+        "1",
+        "½",
+        "2",
+        "¼"
+      ],
+      "corretta": 0,
+      "spiegazione": "In serie i condensatori hanno la stessa carica Q. L'energia è U = Q²/(2C): a parità di carica è inversamente proporzionale alla capacità. U(2 μF)/U(8 μF) = 8/2 = 4.\n\nB) Uguale energia richiederebbe uguale capacità.\nC) e D) Non corrispondono ad alcuna delle relazioni dell'energia.\nE) ¼ è il rapporto che si avrebbe in parallelo, a parità di tensione, con U = ½ · C · V²."
+    },
+    {
+      "id": "es-117",
+      "numero": 117,
+      "unita": "u6",
+      "tipo": "multipla",
+      "argomento": "Dielettrico in un condensatore isolato",
+      "testo": "Un condensatore carico viene scollegato dal generatore. Successivamente, lo spazio tra le armature viene completamente riempito con un dielettrico di costante dielettrica relativa pari a 4, senza che avvengano perdite di carica e senza variazioni nella geometria del condensatore. Rispetto ai valori iniziali, dopo l'inserimento del dielettrico:",
+      "opzioni": [
+        "La capacità quadruplica, la tensione quadruplica e l'energia resta uguale",
+        "La capacità resta uguale, la tensione resta uguale e l'energia diventa un quarto",
+        "La capacità resta uguale, la tensione diventa un quarto e l'energia diventa un quarto",
+        "La capacità quadruplica, la tensione diventa un quarto e l'energia diventa un quarto",
+        "La capacità quadruplica, la tensione resta uguale e l'energia diventa un quarto"
+      ],
+      "corretta": 3,
+      "spiegazione": "Il dielettrico moltiplica la capacità per εᵣ = 4. Scollegato dal generatore, il condensatore conserva la carica: V = Q/C diventa un quarto, e l'energia U = Q²/(2C) diventa un quarto.\n\nA) Con Q costante, se C aumenta V diminuisce.\nB) e C) La capacità dipende dal dielettrico: cambia.\nE) La tensione resterebbe costante solo con il condensatore collegato al generatore; in quel caso però l'energia aumenterebbe."
+    },
+    {
+      "id": "es-118",
+      "numero": 118,
+      "unita": "u5",
+      "tipo": "multipla",
+      "argomento": "Primo principio in due trasformazioni",
+      "testo": "Un gas subisce due trasformazioni. Nella prima, a volume costante, assorbe 500 J di calore. Nella seconda si espande adiabaticamente e compie 180 J di lavoro sull'ambiente. Non avvengono altri trasferimenti. La variazione complessiva di energia interna del gas è:",
+      "opzioni": [
+        "680 J",
+        "500 J",
+        "180 J",
+        "0 J",
+        "320 J"
+      ],
+      "corretta": 4,
+      "spiegazione": "Prima trasformazione: L = 0, ΔU = +500 J. Seconda: Q = 0, ΔU = −180 J. In totale 500 − 180 = 320 J.\n\nA) Somma il lavoro compiuto come se fosse energia ricevuta.\nB) Considera solo la prima trasformazione.\nC) Considera solo la seconda, e con il segno sbagliato.\nD) ΔU sarebbe zero solo se il gas tornasse allo stato iniziale."
+    },
+    {
+      "id": "es-119",
+      "numero": 119,
+      "unita": "u1",
+      "tipo": "multipla",
+      "argomento": "Microcoulomb",
+      "testo": "Un sensore elettrostatico misura una carica di 3,0 microcoulomb su una piccola sfera. La stessa carica espressa in coulomb è:",
+      "opzioni": [
+        "3,0 · 10⁻⁹ C",
+        "3,0 · 10⁻³ C",
+        "3,0 · 10⁻⁶ C",
+        "3,0 C",
+        "3,0 · 10⁻¹² C"
+      ],
+      "corretta": 2,
+      "spiegazione": "Il prefisso micro vale 10⁻⁶: 3,0 μC = 3,0 · 10⁻⁶ C.\n\nA) 10⁻⁹ è il prefisso nano.\nB) 10⁻³ è il prefisso milli.\nD) Ignora il prefisso.\nE) 10⁻¹² è il prefisso pico."
+    },
+    {
+      "id": "es-120",
+      "numero": 120,
+      "unita": "u3",
+      "tipo": "multipla",
+      "argomento": "Forza su un portello sul fondo",
+      "testo": "Un recipiente chiuso contiene 0,30 m di olio sopra 0,70 m di acqua. Un pistone di area 50 cm² applica sulla superficie dell'olio una forza aggiuntiva di 200 N. Sul fondo è presente un portello di area 20 cm², con pressione atmosferica sul lato esterno. Usa ρ_olio = 800 kg/m³; ρ_acqua = 1,0 · 10³ kg/m³; g = 10 m/s². Il modulo della forza netta esercitata sul portello è:",
+      "opzioni": [
+        "188 N",
+        "80,0 N",
+        "98,8 N",
+        "988 N",
+        "18,8 N"
+      ],
+      "corretta": 2,
+      "spiegazione": "Sopra la pressione atmosferica, sul fondo agiscono: il pistone, 200/0,0050 = 40 000 Pa; l'olio, 800 · 10 · 0,30 = 2400 Pa; l'acqua, 1000 · 10 · 0,70 = 7000 Pa. In tutto 49 400 Pa, che sul portello di 0,0020 m² danno 98,8 N; l'atmosfera agisce su entrambi i lati e si elide.\n\nA) 188 N è dieci volte il contributo dei soli liquidi (18,8 N): un errore di un fattore 10.\nB) 80,0 N considera solo il contributo del pistone, 40 000 Pa · 0,0020 m².\nD) 988 N sbaglia di un fattore 10 la conversione dei cm².\nE) 18,8 N considera solo la pressione dei due liquidi."
+    },
+    {
+      "id": "es-121",
+      "numero": 121,
+      "unita": "u2",
+      "tipo": "multipla",
+      "argomento": "Due carrelli collegati",
+      "testo": "Due carrelli A e B sono collegati da un filo su una guida orizzontale senza attrito. Una forza esterna di 18 N tira il carrello B. La tensione del filo che tira il carrello A vale 6 N. Il rapporto m_B/m_A tra le masse dei due carrelli è:",
+      "opzioni": [
+        "3",
+        "2",
+        "½",
+        "1",
+        "⅓"
+      ],
+      "corretta": 1,
+      "spiegazione": "I due carrelli hanno la stessa accelerazione. Su A agisce solo la tensione: 6 = m_A · a. Su B agiscono la forza esterna e la tensione all'indietro: 18 − 6 = 12 = m_B · a. Il rapporto è 12/6 = 2.\n\nA) 3 = 18/6: dimentica che anche su B il filo tira, all'indietro.\nC) È il rapporto rovesciato, m_A/m_B.\nD) Masse uguali darebbero una tensione di 9 N, metà della forza.\nE) È l'inverso di A."
+    },
+    {
+      "id": "es-122",
+      "numero": 122,
+      "unita": "u3",
+      "tipo": "multipla",
+      "argomento": "Manometro con acqua e olio",
+      "testo": "Un manometro a U contiene acqua. Nel ramo destro, aperto all'atmosfera, sopra l'acqua è presente una colonna di olio alta 0,20 m. Il ramo sinistro è collegato a un gas. La superficie dell'acqua a contatto con il gas si trova 0,050 m sopra l'interfaccia acqua-olio del ramo destro. Usa ρ_olio = 800 kg/m³; ρ_acqua = 1,0 · 10³ kg/m³; g = 10 m/s². La pressione relativa del gas è:",
+      "opzioni": [
+        "2100 Pa",
+        "2600 Pa",
+        "600 Pa",
+        "1100 Pa",
+        "1600 Pa"
+      ],
+      "corretta": 3,
+      "spiegazione": "Al livello dell'interfaccia acqua-olio, nel ramo destro la pressione relativa è quella della colonna d'olio: 800 · 10 · 0,20 = 1600 Pa. Nel ramo sinistro, allo stesso livello, è p(gas) più 0,050 m d'acqua: p + 1000 · 10 · 0,050 = p + 500. Uguagliando: p = 1100 Pa.\n\nA) 2100 Pa somma i 500 Pa invece di sottrarli.\nB) e C) Non derivano dalla corretta applicazione della legge di Stevino ai due rami allo stesso livello.\nE) 1600 Pa trascura il dislivello dell'acqua nel ramo sinistro.\n\nNota: la correzione ufficiale non era leggibile; il risultato è verificato con la legge di Stevino."
+    },
+    {
+      "id": "es-123",
+      "numero": 123,
+      "unita": "u4",
+      "tipo": "multipla",
+      "argomento": "Livello sonoro dopo due pannelli",
+      "testo": "Un suono ha livello 80 dB prima di attraversare due pannelli assorbenti successivi. Ciascun pannello assorbe i 9/10 e trasmette un decimo dell'intensità acustica che riceve. Le altre perdite sono trascurabili. Il livello del suono dopo entrambi i pannelli è:",
+      "opzioni": [
+        "60 dB",
+        "70 dB",
+        "65 dB",
+        "78 dB",
+        "75 dB"
+      ],
+      "corretta": 0,
+      "spiegazione": "Ogni pannello divide l'intensità per 10, cioè toglie 10 dB. Dopo due pannelli l'intensità è un centesimo e il livello 80 − 20 = 60 dB.\n\nB) Conta un solo pannello.\nC) e E) Non corrispondono a fattori di riduzione dell'intensità di 10 o di 100.\nD) 78 dB toglie solo 1 dB per pannello: dividere l'intensità per 10 corrisponde a −10 dB, non a −1 dB."
+    },
+    {
+      "id": "es-124",
+      "numero": 124,
+      "unita": "u5",
+      "tipo": "multipla",
+      "argomento": "Energia interna in una isobara",
+      "testo": "Mezza mole di gas ideale viene riscaldata a pressione costante. La temperatura aumenta di 40 K e il gas assorbe 416 J di calore. Usa R = 8,3 J/(mol · K). La variazione di energia interna del gas è circa:",
+      "opzioni": [
+        "582 J",
+        "250 J",
+        "84 J",
+        "166 J",
+        "416 J"
+      ],
+      "corretta": 1,
+      "spiegazione": "A pressione costante il gas compie un lavoro p · ΔV = n · R · ΔT = 0,5 · 8,3 · 40 = 166 J. Dal primo principio ΔU = Q − L = 416 − 166 = 250 J.\n\nA) 582 J somma il lavoro al calore invece di sottrarlo.\nC) 84 J = 416 − 332: calcola il lavoro con una mole invece di mezza.\nD) 166 J è il lavoro, non la variazione di energia interna.\nE) 416 J è il calore: coinciderebbe con ΔU solo a volume costante."
+    },
+    {
+      "id": "es-125",
+      "numero": 125,
+      "unita": "u6",
+      "tipo": "multipla",
+      "argomento": "Campo e potenziale fra due cariche opposte",
+      "testo": "Due cariche puntiformi di uguale modulo e segno opposto sono fissate agli estremi di un segmento. Si considera il punto medio del segmento. Il potenziale è nullo all'infinito. Nel punto medio si ha:",
+      "opzioni": [
+        "Campo elettrico non nullo e potenziale negativo",
+        "Campo elettrico nullo e potenziale negativo",
+        "Campo elettrico non nullo e potenziale nullo",
+        "Campo elettrico nullo e potenziale nullo",
+        "Campo elettrico non nullo e potenziale positivo"
+      ],
+      "corretta": 2,
+      "spiegazione": "I potenziali sono scalari: kq/r e −kq/r si annullano, potenziale zero. I campi sono vettori: entrambi puntano dalla carica positiva verso la negativa e si sommano, campo diverso da zero.\n\nA) e E) Alla stessa distanza da cariche opposte il potenziale si annulla.\nB) e D) Il campo nullo nel punto medio si ha con due cariche uguali, non opposte."
+    },
+    {
+      "id": "es-126",
+      "numero": 126,
+      "unita": "u7",
+      "tipo": "multipla",
+      "argomento": "Emivita e attività",
+      "testo": "Un campione radioattivo viene osservato in due istanti di tempo distinti. Nel primo istante l'attività (il numero di decadimenti radioattivi che avvengono nell'unità di tempo) è di 640 decadimenti al secondo, mentre nel secondo istante l'attività è di 80 decadimenti al secondo. L'emivita del radionuclide è 5,0 h e il campione non viene alterato. Quanto tempo è trascorso tra le due osservazioni?",
+      "opzioni": [
+        "5,0 h",
+        "15,0 h",
+        "10,0 h",
+        "20,0 h",
+        "40,0 h"
+      ],
+      "corretta": 1,
+      "spiegazione": "640/80 = 8 = 2³: l'attività si è dimezzata tre volte, quindi sono passate tre emivite, 15,0 h.\n\nA) Una sola emivita porterebbe l'attività a 320.\nC) Due emivite la porterebbero a 160.\nD) Quattro emivite la porterebbero a 40.\nE) 40 h = 8 · 5: moltiplica l'emivita per il fattore di riduzione invece che per il numero di dimezzamenti."
+    },
+    {
+      "id": "es-128",
+      "numero": 128,
+      "unita": "u5",
+      "tipo": "completamento",
+      "argomento": "Ciclo di Carnot ed entropia",
+      "testo": "Una macchina di Carnot compie un ciclo completo tra due sorgenti a temperatura costante. Alla fine del ciclo il fluido di lavoro ritorna esattamente allo stato termodinamico iniziale. Si considera il sistema formato dal fluido e dalle due sorgenti. Al termine di un ciclo completo la variazione di entropia di questo sistema è ……",
+      "accettate": [
+        "nulla",
+        "zero"
+      ],
+      "spiegazione": "Il ciclo di Carnot è reversibile. Il fluido torna allo stato iniziale, quindi la sua entropia non cambia; la sorgente calda perde Q₁/T₁ e la fredda guadagna Q₂/T₂, e per un ciclo reversibile i due termini sono uguali. Il totale è zero.\n\nPer una macchina reale, irreversibile, sarebbe positivo.\n\nNota: nella fonte la parte finale del testo e le opzioni non sono leggibili; la frase è completata in forma di lacuna."
+    }
+  ]
+}

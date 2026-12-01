@@ -32,6 +32,11 @@ esportazione e importazione di un file JSON.
   test per unità e da «tutto il programma», così restano una simulazione
   pulita; gli errori fatti lì entrano comunque in «I miei errori» e nei
   ripassi. La voce di ogni appello riporta l'esito dell'ultimo tentativo.
+- **Raccolte di esercizi**: quesiti da una fonte unica, allenabili da soli. In
+  fisica c'è la «Raccolta di esercizi» (63 quesiti): test misto da 15 (8 a
+  risposta multipla + 7 a completamento, prima le inedite, poi le sbagliate) e
+  test per le unità con almeno 5 quesiti. Fuori dai test normali; gli errori
+  entrano in «I miei errori» e nei ripassi.
 - **Estrae solo domande mai somministrate su questo dispositivo.** Quando
   l'unità è esaurita lo dice esplicitamente, prima di iniziare, e chiede
   conferma; nel ripescaggio dà la precedenza alle domande sbagliate (più errori
@@ -43,7 +48,7 @@ esportazione e importazione di un file JSON.
   risposta data, quella corretta e la spiegazione completa.
 - **Sfoglia le domande**: ripasso libero sull'intero banco della materia, una
   domanda per volta, con filtri per fonte (banco, solo appelli ufficiali,
-  entrambi), unità, tipo e stato (mai somministrate, già viste, sbagliate) e ricerca nel testo, nell'argomento e nella spiegazione. Si
+  solo raccolte di esercizi, tutto), unità, tipo e stato (mai somministrate, già viste, sbagliate) e ricerca nel testo, nell'argomento e nella spiegazione. Si
   può provare a rispondere e vedere subito correzione e spiegazione, oppure
   scoprire direttamente la risposta. **Non tocca lo storico**: nulla viene
   marcato come somministrato, nessun errore entra nel ripasso, il serbatoio
@@ -84,10 +89,13 @@ questions/
   fisica/
     index.json
     fisica-u1-01.json …
+    raccolte/
+      fisica-esercizi.json  raccolta da fonte unica (id es-001 …, campo numero)
   biologia/
     index.json
     biologia-u1-01.json …
 tools/valida.py         validatore da eseguire prima di pubblicare
+tools/test/             test nel browser (Playwright): node tools/test/raccolta.test.js
 tools/prossimo.py       prossimo lotto e primo id libero, per unità
 SPEC-NUOVA-MATERIA.md   specifica per chi genera le domande di una materia
 ISTRUZIONI-PROGETTO.md  cosa scrivere nelle istruzioni dei progetti Claude

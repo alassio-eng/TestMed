@@ -24,7 +24,9 @@ LETTERE = "ABCDE"
 
 
 def norm(s):
-    s = unicodedata.normalize("NFD", str(s).lower())
+    # come nell'app: meno tipografico = trattino, < e > = minore e maggiore
+    s = str(s).replace("\u2212", "-").replace("<", " minore ").replace(">", " maggiore ")
+    s = unicodedata.normalize("NFD", s.lower())
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
     s = re.sub(r"['’`]", " ", s)
     s = re.sub(r"[^a-z0-9\s-]", " ", s)
@@ -176,13 +178,81 @@ def valida_materia(base, voce, errori, avvisi):
             per_tipo[tipo] += 1
 
     appelli = valida_appelli(mid, dirname, idx, ammesse, visti, errori, avvisi)
+    raccolte = valida_raccolte(mid, dirname, idx, ammesse, visti, errori, avvisi)
 
     return {
         "id": mid, "nome": idx.get("nome", mid), "unita": unita,
         "per_unita": per_unita, "per_tipo": per_tipo, "lotti": len(lotti),
         "posizioni": posizioni, "piu_lunga": piu_lunga, "multiple": multiple,
-        "sequenze": sequenze, "appelli": appelli,
+        "sequenze": sequenze, "appelli": appelli, "raccolte": raccolte,
     }
+
+
+def valida_raccolte(mid, dirname, idx, ammesse, visti, errori, avvisi):
+    """Raccolte di esercizi da una fonte unica: stesso formato delle domande
+    del banco più il campo «numero» della fonte. Non hanno vincoli sul
+    numero di quesiti né sull'ordine; si controllano struttura, id (unici
+    anche rispetto al banco e agli appelli), unità e risposte."""
+    voci = idx.get("raccolte") or []
+    cartella = os.path.join(dirname, "raccolte")
+    dichiarati = {v.get("file") for v in voci}
+    if os.path.isdir(cartella):
+        for n in sorted(os.listdir(cartella)):
+            if n.endswith(".json") and "raccolte/" + n not in dichiarati:
+                avvisi.append(f"{mid}: raccolte/{n} è sul disco ma non è elencato nell'indice")
+    riepilogo = []
+    for v in voci:
+        if not v.get("id") or not v.get("file"):
+            errori.append(f"{mid}: voce di raccolta senza id o senza file")
+            continue
+        p = os.path.join(dirname, v["file"])
+        if not os.path.exists(p):
+            errori.append(f"{mid}: l'indice elenca la raccolta {v['file']}, che non esiste")
+            continue
+        dati = leggi(p, errori, f"{mid}/{v['file']}")
+        if dati is None:
+            continue
+        domande = dati.get("domande") or []
+        numeri = [q.get("numero") for q in domande]
+        if len(set(numeri)) != len(numeri) or not all(isinstance(n, int) for n in numeri):
+            errori.append(f"{mid}/{v['file']}: «numero» mancante o ripetuto")
+        for q in domande:
+            qid = q.get("id")
+            dove = f"{mid} · {qid} (raccolta {v['id']})"
+            if not qid:
+                errori.append(f"{mid}/{v['file']}: quesito senza id"); continue
+            if qid in visti:
+                errori.append(f"{dove}: id duplicato (già in {visti[qid]})"); continue
+            visti[qid] = v["file"]
+            if q.get("unita") not in ammesse:
+                errori.append(f"{dove}: unità «{q.get('unita')}» non dichiarata")
+            for campo in ("testo", "spiegazione", "argomento"):
+                if not q.get(campo):
+                    errori.append(f"{dove}: manca il campo «{campo}»")
+            if q.get("tipo") == "multipla":
+                opz = q.get("opzioni") or []
+                c = q.get("corretta")
+                if len(opz) != 5 or len({" ".join(o.split()).lower() for o in opz}) != 5:
+                    errori.append(f"{dove}: servono 5 opzioni diverse")
+                if not isinstance(c, int) or isinstance(c, bool) or not 0 <= c < len(opz):
+                    errori.append(f"{dove}: indice della risposta corretta non valido"); continue
+                citate = set(re.findall(r"(?:^|(?<=[\s«\"'(\[]))([A-E])\)", q.get("spiegazione", "")))
+                if LETTERE[c] in citate:
+                    errori.append(f"{dove}: la spiegazione cita la lettera della risposta corretta")
+                if set(LETTERE[:len(opz)]) - {LETTERE[c]} - citate:
+                    avvisi.append(f"{dove}: la spiegazione non analizza {sorted(set(LETTERE[:len(opz)]) - {LETTERE[c]} - citate)}")
+            elif q.get("tipo") == "completamento":
+                acc = q.get("accettate")
+                if not isinstance(acc, list) or not acc or any(norm(a) == "" for a in acc):
+                    errori.append(f"{dove}: «accettate» mancante o con voci vuote")
+                elif len({norm(a) for a in acc}) != len(acc):
+                    avvisi.append(f"{dove}: risposte accettate equivalenti dopo la normalizzazione")
+                if "……" not in q.get("testo", ""):
+                    avvisi.append(f"{dove}: il testo non contiene la lacuna «……»")
+            else:
+                errori.append(f"{dove}: tipo sconosciuto «{q.get('tipo')}»")
+        riepilogo.append((v["id"], len(domande)))
+    return riepilogo
 
 
 def valida_appelli(mid, dirname, idx, ammesse, visti, errori, avvisi):
@@ -331,6 +401,9 @@ def main() -> int:
         if r["appelli"]:
             print("  appelli ufficiali (fuori dal banco): " +
                   " · ".join(f"{a} {n} quesiti" for a, n in r["appelli"]))
+        if r.get("raccolte"):
+            print("  raccolte di esercizi (fuori dal banco): " +
+                  " · ".join(f"{a} {n} quesiti" for a, n in r["raccolte"]))
         if r["multiple"]:
             pos = " ".join(f"{LETTERE[i]}:{r['posizioni'][i]}" for i in range(5))
             quota = 100 * r["piu_lunga"] / r["multiple"]

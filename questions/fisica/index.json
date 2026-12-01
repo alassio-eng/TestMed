@@ -2,7 +2,7 @@
   "schema": 2,
   "materia": "fisica",
   "nome": "Fisica",
-  "aggiornato": "2026-10-05",
+  "aggiornato": "2026-12-01",
   "fonteQuote": "quote per unità ricavate da un appello ufficiale, non stimate",
   "formato": {
     "unita": {
@@ -92,6 +92,13 @@
       "nome": "2° appello",
       "data": "2025-12-10",
       "file": "appelli/fisica-2025-2.json"
+    }
+  ],
+  "raccolte": [
+    {
+      "id": "esercizi",
+      "nome": "Raccolta di esercizi",
+      "file": "raccolte/fisica-esercizi.json"
     }
   ]
 }

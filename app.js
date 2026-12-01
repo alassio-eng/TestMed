@@ -20,7 +20,7 @@ const RIPASSO_1 = 3 * GIORNO;
 const RIPASSO_2 = 10 * GIORNO;
 // deve coincidere con VERSIONE in sw.js: la mostra «Dati e backup», così si
 // vede subito quale versione dell'app sta girando sul dispositivo
-const APP_VERSIONE = 'v13';
+const APP_VERSIONE = 'v14';
 const STORE_KEY = 'bancoChimica.v1';     // slot storico: il contenuto è migrato, non la chiave
 const MATERIA_KEY = 'bancoChimica.materia';
 const SCHEMA_STATO = 2;
@@ -78,9 +78,14 @@ function toast(msg) {
 }
 
 /* Normalizzazione delle risposte a completamento:
-   minuscole, accenti rimossi, punteggiatura via, articoli iniziali via. */
+   minuscole, accenti rimossi, punteggiatura via, articoli iniziali via.
+   Il meno tipografico vale come il trattino (−0,75 = -0,75) e i simboli
+   < e > valgono come le parole «minore» e «maggiore». */
 function normalizza(s) {
   return String(s == null ? '' : s)
+    .replace(/\u2212/g, '-')
+    .replace(/</g, ' minore ')
+    .replace(/>/g, ' maggiore ')
     .toLowerCase()
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .replace(/['’`]/g, ' ')
@@ -279,7 +284,10 @@ async function caricaBanco(forzaRete) {
       unita: [], lotti: [], domande: [], perUnita: {},
       // gli appelli ufficiali stanno fuori dal banco: non entrano nei test per
       // unità né in «Tutto il programma», così restano una simulazione pulita
-      appelli: [], ufficiali: []
+      appelli: [], ufficiali: [],
+      // raccolte di esercizi da una fonte unica: anche loro fuori dal banco,
+      // con test propri composti solo con le loro domande
+      raccolte: [], esercizi: []
     };
     try {
       const idx = await leggi(dir + 'index.json');
@@ -288,6 +296,7 @@ async function caricaBanco(forzaRete) {
       m.unita = (idx.unita || []).map(u => Object.assign({ quota: 0, obiettivo: 0 }, u));
       m.lotti = idx.lotti || [];
       m.elencoAppelli = idx.appelli || [];
+      m.elencoRaccolte = idx.raccolte || [];
       m.aggiornato = idx.aggiornato || null;
     } catch (e) {
       problemi.push(`Materia ${voce.id}: indice non caricato (${e.message})`);
@@ -341,6 +350,27 @@ async function caricaBanco(forzaRete) {
         if (app.domande.length) m.appelli.push(app);
       } catch (e) {
         problemi.push(`Appello ${m.id}/${voceApp.file} non caricato: ${e.message}`);
+      }
+    }
+
+    for (const voceRac of (m.elencoRaccolte || [])) {
+      try {
+        const dati = await leggi(dir + voceRac.file);
+        const rac = { id: voceRac.id, nome: voceRac.nome || dati.nome || voceRac.id, domande: [] };
+        (dati.domande || []).forEach((q, i) => {
+          const err = validaDomanda(q, m, voceRac.file, i);
+          if (err) { problemi.push(err); return; }
+          q.materia = m.id;
+          q.raccolta = rac.id;
+          const k = chiave(m.id, q.id);
+          if (banco.perId[k]) { problemi.push(`Id duplicato ignorato: ${k}`); return; }
+          banco.perId[k] = q;
+          rac.domande.push(q);
+          m.esercizi.push(q);
+        });
+        if (rac.domande.length) m.raccolte.push(rac);
+      } catch (e) {
+        problemi.push(`Raccolta ${m.id}/${voceRac.file} non caricata: ${e.message}`);
       }
     }
     materie.push(m);
@@ -439,8 +469,12 @@ function prioritaRipescaggio(a, b) {
 /* Estrae `n` domande di un dato tipo da una unità: prima quelle mai
    somministrate, poi le già viste con la precedenza a quelle sbagliate. */
 function estrai(m, k, tipo, n, prese) {
+  return estraiDa(m.perUnita[k] || [], tipo, n, prese);
+}
+
+function estraiDa(insieme, tipo, n, prese) {
   if (n <= 0) return { presi: [], ripescate: 0, mancano: 0 };
-  const pool = (m.perUnita[k] || []).filter(q => q.tipo === tipo && !prese.has(q.id));
+  const pool = insieme.filter(q => q.tipo === tipo && !prese.has(q.id));
   const presi = shuffle(pool.filter(q => !vistaDi(q))).slice(0, n);
   let ripescate = 0;
   if (presi.length < n) {
@@ -670,6 +704,12 @@ function renderFormato() {
     p3.append(' — le prove reali dello scorso anno, intere e nell\'ordine originale. Restano fuori dagli altri test, così ognuna è una simulazione pulita; gli errori entrano comunque in «I miei errori».');
     box.appendChild(p3);
   }
+  if (m.raccolte.length) {
+    const p4 = el('p', 'hint');
+    p4.appendChild(el('strong', null, 'Raccolte di esercizi'));
+    p4.append(` — domande da una fonte unica, con test propri di ${f.unita.totale} domande (${f.unita.multipla} + ${f.unita.completamento}) pescati solo da lì. Restano fuori dagli altri test; gli errori entrano in «I miei errori».`);
+    box.appendChild(p4);
+  }
 }
 
 const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio',
@@ -683,6 +723,49 @@ const ambitoAppello = id => 'appello:' + id;
 const appelloDaAmbito = (m, ambito) => (m && typeof ambito === 'string' && ambito.startsWith('appello:'))
   ? m.appelli.find(a => ambitoAppello(a.id) === ambito) || null
   : null;
+
+/* Raccolte di esercizi: test misto da 15 e, per le unità con abbastanza
+   domande, test della singola unità. */
+const MIN_UNITA_RACCOLTA = 5;
+
+function renderRaccolte() {
+  const m = M();
+  const box = $('#raccolte-box');
+  box.innerHTML = '';
+  box.hidden = !m || !m.raccolte.length;
+  if (box.hidden) return;
+  const fmt = m.formato.unita;
+  for (const rac of m.raccolte) {
+    box.appendChild(el('h2', null, rac.nome));
+    const lista = el('div', 'unit-list');
+    const ined = rac.domande.filter(q => !vistaDi(q)).length;
+    const b = el('button', 'unit full raccolta');
+    b.type = 'button';
+    b.append(el('div', 'unit-tag', '✦'));
+    const body = el('div', 'unit-body');
+    body.appendChild(el('div', 'unit-name', 'Test misto dalla raccolta'));
+    body.appendChild(el('div', 'unit-meta',
+      `${fmt.totale} domande, ${fmt.multipla} a risposta multipla e ${fmt.completamento} a completamento, pescate solo da qui · ${ined} inedite su ${rac.domande.length}`));
+    b.appendChild(body);
+    b.addEventListener('click', () => avviaRaccolta(rac.id));
+    lista.appendChild(b);
+    for (const u of unitaDi(m)) {
+      const pool = rac.domande.filter(q => q.unita === u.id);
+      if (pool.length < MIN_UNITA_RACCOLTA) continue;
+      const iu = pool.filter(q => !vistaDi(q)).length;
+      const bu = el('button', 'unit raccolta');
+      bu.type = 'button';
+      bu.append(el('div', 'unit-tag', u.id.toUpperCase()));
+      const bb = el('div', 'unit-body');
+      bb.appendChild(el('div', 'unit-name', u.nome));
+      bb.appendChild(el('div', 'unit-meta', `${Math.min(fmt.totale, pool.length)} domande · ${iu} inedite su ${pool.length}`));
+      bu.appendChild(bb);
+      bu.addEventListener('click', () => avviaRaccolta(rac.id, u.id));
+      lista.appendChild(bu);
+    }
+    box.appendChild(lista);
+  }
+}
 
 function renderAppelli() {
   const m = M();
@@ -719,6 +802,7 @@ function renderHome() {
   renderMaterie();
   renderFormato();
   renderAppelli();
+  renderRaccolte();
 
   const tot = m ? m.domande.length : 0;
   const inedite = m ? m.domande.filter(q => !vistaDi(q)).length : 0;
@@ -817,6 +901,46 @@ function avviaAppello(id) {
   partenza(a.domande.slice(), ambitoAppello(a.id));
 }
 
+/* Test da una raccolta: stesso formato del test di unità (8 + 7), domande
+   pescate solo dalla raccolta, prima le mai viste e poi le sbagliate. */
+const ambitoRaccolta = (id, unita) => 'raccolta:' + id + (unita ? ':' + unita : '');
+
+function componiRaccolta(rac, unita) {
+  const m = M();
+  const fmt = m.formato.unita;
+  const pool = unita ? rac.domande.filter(q => q.unita === unita) : rac.domande;
+  const prese = new Set();
+  const scelte = [];
+  const avvisi = [];
+  let ripescate = 0;
+  const mancanti = {};
+  for (const tipo of ['multipla', 'completamento']) {
+    const r = estraiDa(pool, tipo, fmt[tipo], prese);
+    scelte.push(...r.presi); ripescate += r.ripescate; mancanti[tipo] = r.mancano;
+  }
+  // un tipo che non basta si compensa con l'altro
+  for (const [tipo, altro] of [['multipla', 'completamento'], ['completamento', 'multipla']]) {
+    if (mancanti[tipo] <= 0) continue;
+    const r = estraiDa(pool, altro, mancanti[tipo], prese);
+    scelte.push(...r.presi); ripescate += r.ripescate;
+  }
+  if (ripescate) {
+    avvisi.push(`Le domande mai somministrate della raccolta sono esaurite: ${ripescate} ${plur(ripescate, 'domanda già vista è stata ripescata', 'domande già viste sono state ripescate')}, dando la precedenza a quelle sbagliate.`);
+  }
+  ordinaComeAppello(scelte);
+  return { domande: scelte, avvisi };
+}
+
+function avviaRaccolta(id, unita) {
+  const m = M();
+  const rac = m && m.raccolte.find(x => x.id === id);
+  if (!rac) { toast('Raccolta non disponibile.'); return; }
+  const { domande, avvisi } = componiRaccolta(rac, unita);
+  if (!domande.length) { toast('Nessuna domanda disponibile per questa scelta.'); return; }
+  if (avvisi.length && !confirm(avvisi.join('\n\n') + '\n\nProcedo comunque?')) return;
+  partenza(domande, ambitoRaccolta(id, unita));
+}
+
 function avviaTestDaElenco(chiavi, etichetta) {
   const domande = componiTestDaElenco(chiavi, MAX_RIPASSO);
   if (!domande.length) { toast('Nessuna domanda da ripassare.'); return; }
@@ -848,6 +972,11 @@ function etichettaAmbito(a) {
   if (a === 'all') return (m ? m.abbrev + ' · ' : '') + 'Tutto il programma';
   if (a === 'errori') return 'Test di soli errori';
   if (a === 'ripasso') return 'Ripasso in scadenza';
+  if (typeof a === 'string' && a.startsWith('raccolta:')) {
+    const [, id, un] = a.split(':');
+    const rac = m && m.raccolte.find(x => x.id === id);
+    return (m ? m.abbrev + ' · ' : '') + (rac ? rac.nome : 'Raccolta') + (un ? ' · ' + un.toUpperCase() : '');
+  }
   if (typeof a === 'string' && a.startsWith('appello:')) {
     const app = appelloDaAmbito(m, a);
     const anno = app && app.data ? ' ' + app.data.slice(0, 4) : '';
@@ -865,7 +994,8 @@ function renderDomanda() {
 
   box.appendChild(el('div', 'qtype',
     (q.tipo === 'multipla' ? 'Risposta multipla' : 'Completamento') + ' · ' + q.unita.toUpperCase() +
-    (q.appello ? ' · quesito ufficiale n. ' + q.numero : '')));
+    (q.appello ? ' · quesito ufficiale n. ' + q.numero : '') +
+    (q.raccolta ? ' · esercizio n. ' + q.numero : '')));
   box.appendChild(el('div', 'qtext', q.testo));
 
   if (q.tipo === 'multipla') {
@@ -1069,9 +1199,15 @@ const sfoglio = { elenco: [], i: 0, data: null, rivelata: false };
 function fonteSfoglio(m, fonte) {
   if (!m) return [];
   if (fonte === 'ufficiali') return m.ufficiali;
-  if (fonte === 'tutte') return m.domande.concat(m.ufficiali);
+  if (fonte === 'raccolte') return m.esercizi;
+  if (fonte === 'tutte') return m.domande.concat(m.ufficiali, m.esercizi);
   return m.domande;
 }
+
+const etichettaRaccolta = (m, q) => {
+  const r = m && m.raccolte.find(x => x.id === q.raccolta);
+  return `${r ? r.nome : 'Raccolta'} · esercizio n. ${q.numero}`;
+};
 
 const etichettaAppello = (m, q) => {
   const a = m && m.appelli.find(x => x.id === q.appello);
@@ -1110,9 +1246,14 @@ function elencoSfoglio() {
 function renderFiltriSfoglio() {
   const m = M();
   const fonte = $('#browse-source');
-  const ufficialiDisponibili = !!(m && m.ufficiali.length);
-  [...fonte.options].forEach(o => { if (o.value) o.disabled = !ufficialiDisponibili; });
-  if (!ufficialiDisponibili) fonte.value = '';
+  const disponibile = {
+    '': true,
+    ufficiali: !!(m && m.ufficiali.length),
+    raccolte: !!(m && m.esercizi.length),
+    tutte: !!(m && (m.ufficiali.length || m.esercizi.length))
+  };
+  [...fonte.options].forEach(o => { o.disabled = !disponibile[o.value]; });
+  if (!disponibile[fonte.value]) fonte.value = '';
   const pool = fonteSfoglio(m, fonte.value);
 
   const sel = $('#browse-unit');
@@ -1176,6 +1317,7 @@ function renderSfoglio() {
   box.appendChild(testa);
   const segni = el('div', 'browse-tags');
   if (q.appello) segni.appendChild(el('span', 'tag uff', etichettaAppello(m, q)));
+  if (q.raccolta) segni.appendChild(el('span', 'tag uff', etichettaRaccolta(m, q)));
   if (vistaDi(q)) segni.appendChild(el('span', 'tag', 'già somministrata'));
   if (erroreDi(q) && !erroreDi(q).risolto) segni.appendChild(el('span', 'tag ko', 'sbagliata in passato'));
   if (segni.children.length) box.appendChild(segni);
@@ -1254,6 +1396,7 @@ function vociErrore(e, superata) {
   const meta = el('div', 'meta');
   meta.appendChild(el('span', null, `${q.unita.toUpperCase()} · ${q.argomento || 'senza argomento'}`));
   if (q.appello) meta.appendChild(el('span', 'uff', etichettaAppello(banco.materie.find(x => x.id === q.materia), q)));
+  if (q.raccolta) meta.appendChild(el('span', 'uff', etichettaRaccolta(banco.materie.find(x => x.id === q.materia), q)));
   meta.appendChild(el('span', null, `sbagliata ${e.n} ${plur(e.n, 'volta', 'volte')}`));
   meta.appendChild(el('span', null, `ultimo errore ${fmtDate(e.ultimoErrore)}`));
   if (superata) {
@@ -1390,7 +1533,8 @@ function renderDati() {
       : 'nessuna unità definita';
     info.appendChild(el('p', null,
       `${m.nome}: ${m.domande.length} domande da ${m.lotti.length} ${plur(m.lotti.length, 'lotto', 'lotti')} — ${dett}` +
-      (m.appelli.length ? ` · più ${m.ufficiali.length} quesiti di ${m.appelli.length} ${plur(m.appelli.length, 'appello ufficiale', 'appelli ufficiali')}` : '')));
+      (m.appelli.length ? ` · più ${m.ufficiali.length} quesiti di ${m.appelli.length} ${plur(m.appelli.length, 'appello ufficiale', 'appelli ufficiali')}` : '') +
+      (m.raccolte.length ? ` · più ${m.esercizi.length} esercizi ${plur(m.raccolte.length, 'della raccolta', 'delle raccolte')}` : '')));
   }
   info.appendChild(el('p', null, `Versione dell'app: ${APP_VERSIONE}.`));
   $('#import-result').textContent = '';

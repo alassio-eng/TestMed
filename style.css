@@ -293,6 +293,7 @@ label.radio input { margin-right: 8px; }
 
 /* appelli ufficiali: stessa forma delle unità, segnati come prove reali */
 .unit.appello .unit-tag { background: var(--ink); color: var(--surface); font-size: 12px; }
+.unit.raccolta:not(.full) .unit-tag { background: var(--surface-2); color: var(--ink); }
 
 .unit-body { flex: 1; min-width: 0; }
 .unit-name { font-weight: 600; font-size: 15px; }

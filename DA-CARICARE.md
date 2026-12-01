@@ -1,9 +1,13 @@
-# Delta: aggiornamento automatico della PWA (v13)
+# Delta: raccolta di esercizi di fisica (v14)
 
-Carica sovrascrivendo app.js e sw.js.
+Carica sovrascrivendo, mantenendo le cartelle:
 
-- Riaperta dallo sfondo, l'app controlla se c'è una versione nuova e si ricarica da sola.
-- Se c'è un test in corso, l'aggiornamento aspetta il ritorno alla schermata iniziale.
-- In «Dati e backup» compare la versione che sta girando: dopo il caricamento deve dire v13.
+- app.js, sw.js, style.css, index.html
+- questions/fisica/index.json
+- questions/fisica/raccolte/fisica-esercizi.json (cartella nuova)
+- tools/valida.py, tools/test/raccolta.test.js (nuovo)
+- README.md, SPEC-NUOVA-MATERIA.md
+
+Dopo il caricamento, in «Dati e backup» la versione deve dire v14.
 
 Questo file non va caricato.

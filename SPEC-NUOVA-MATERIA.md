@@ -169,6 +169,28 @@ quesito le dichiara entrambe giuste con `"corrette": [1, 3]` accanto a
 `"corretta": 1`. Le spiegazioni sono scritte per il banco, non copiate da
 correzioni pubblicate altrove.
 
+### Raccolte di esercizi
+
+Un insieme di quesiti da una fonte unica (un eserciziario, una dispensa) che si
+vuole allenare da solo sta in `questions/<materia>/raccolte/<materia>-<nome>.json`,
+elencato nell'indice della materia:
+
+```json
+"raccolte": [
+  { "id": "esercizi", "nome": "Raccolta di esercizi", "file": "raccolte/fisica-esercizi.json" }
+]
+```
+
+Formato delle domande identico a quello del banco, più il campo `numero`
+(numerazione della fonte). Gli id seguono lo schema `es-<numero a tre cifre>`
+(`es-007`) e non si toccano mai. Non ci sono vincoli sul numero di quesiti né
+sulla ripartizione per tipo. Le domande restano fuori dai test per unità e da
+«tutto il programma»; nella home la raccolta ha un test misto da 15 (8 + 7,
+prima le inedite, poi le sbagliate) e un test per ogni unità con almeno 5
+quesiti. Gli errori entrano in «I miei errori» e nei ripassi. Un quesito
+difettoso nella fonte si corregge o si converte, e lo si dichiara nella
+spiegazione.
+
 ## 4. Come devono essere le domande
 
 Sono le regole con cui è stato costruito il banco di chimica. Rispettale: sono
