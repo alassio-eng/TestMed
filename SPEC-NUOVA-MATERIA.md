@@ -156,8 +156,9 @@ e sono elencate nell'indice della materia, a parte rispetto ai lotti:
 ]
 ```
 
-Ogni file contiene i 31 quesiti nell'ordine originale, 15 a risposta multipla e
-16 a completamento, con lo stesso formato delle domande del banco più il campo
+Ogni file contiene i 31 quesiti nell'ordine originale, prima quelli a risposta
+multipla e poi quelli a completamento, nella ripartizione della prova (15 + 16
+negli appelli 2025, 21 + 10 nel 1° appello 2026/27), con lo stesso formato delle domande del banco più il campo
 `numero`, il numero del quesito nella prova. Gli id seguono lo schema
 `app<anno a due cifre>-<n>-<numero a due cifre>` (`app25-1-01`) e non si
 toccano mai, come quelli del banco.

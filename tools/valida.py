@@ -262,7 +262,7 @@ def valida_appelli(mid, dirname, idx, ammesse, visti, errori, avvisi):
     quelli ufficiali, quindi qui non si misurano posizione e lunghezza della
     risposta corretta, che non sono state scelte da noi. Si controllano
     invece struttura, unicità degli id (anche rispetto al banco), unità,
-    formato 15 + 16 e numerazione originale."""
+    struttura 31 quesiti (multipla, poi completamento) e numerazione originale."""
     voci = idx.get("appelli") or []
     cartella = os.path.join(dirname, "appelli")
     dichiarati = {v.get("file") for v in voci}
@@ -285,8 +285,12 @@ def valida_appelli(mid, dirname, idx, ammesse, visti, errori, avvisi):
             continue
         domande = dati.get("domande") or []
         tipi = [q.get("tipo") for q in domande]
-        if tipi != ["multipla"] * 15 + ["completamento"] * 16:
-            errori.append(f"{etich}: un appello ha 31 quesiti, 15 a risposta multipla seguiti da 16 a completamento")
+        # 31 quesiti, prima tutti quelli a risposta multipla e poi quelli a
+        # completamento. La ripartizione cambia da una prova all'altra (15 + 16
+        # nel 2025, 21 + 10 nel 1° appello 2026/27): si riproduce quella ufficiale.
+        nm = tipi.count("multipla")
+        if len(tipi) != 31 or nm == 0 or tipi != ["multipla"] * nm + ["completamento"] * (31 - nm):
+            errori.append(f"{etich}: un appello ha 31 quesiti, prima quelli a risposta multipla e poi quelli a completamento")
         if [q.get("numero") for q in domande] != list(range(1, len(domande) + 1)):
             errori.append(f"{etich}: la numerazione originale dei quesiti non è 1…{len(domande)}")
         for q in domande:

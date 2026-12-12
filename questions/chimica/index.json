@@ -2,7 +2,7 @@
   "schema": 2,
   "materia": "chimica",
   "nome": "Chimica e propedeutica biochimica",
-  "aggiornato": "2026-10-05",
+  "aggiornato": "2026-12-12",
   "fonteQuote": "quote per unità del primo appello di novembre 2025",
   "formato": {
     "unita": {
@@ -95,6 +95,12 @@
       "nome": "2° appello",
       "data": "2025-12-10",
       "file": "appelli/chimica-2025-2.json"
+    },
+    {
+      "id": "2026-1",
+      "nome": "1° appello",
+      "data": "2026-12-10",
+      "file": "appelli/chimica-2026-1.json"
     }
   ]
 }

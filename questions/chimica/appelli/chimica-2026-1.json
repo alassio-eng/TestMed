@@ -1,0 +1,493 @@
+{
+  "appello": "chimica-2026-1",
+  "materia": "chimica",
+  "nome": "1° appello",
+  "data": "2026-12-10",
+  "fonte": "Semestre filtro 2026/27, 1° appello del 10/12/2026: testi della prova ufficiale e chiavi pubblicate (21 a risposta multipla e 10 a completamento). Lettera della risposta corretta come nella prova ufficiale; ordine dei distrattori da trascrizione. Spiegazioni originali del banco.",
+  "domande": [
+    {
+      "id": "app26-1-01",
+      "numero": 1,
+      "unita": "u2",
+      "tipo": "multipla",
+      "argomento": "Soluzioni isotoniche",
+      "testo": "Due soluzioni, aventi in comune il solvente, sono isotoniche quando:",
+      "opzioni": [
+        "il soluto di entrambe è un sale",
+        "hanno lo stesso valore della pressione osmotica",
+        "il solvente ha una tensione di vapore trascurabile",
+        "sono costituite dallo stesso soluto",
+        "non sono tra loro miscibili"
+      ],
+      "corretta": 1,
+      "spiegazione": "Isotonia significa uguale pressione osmotica alla stessa temperatura. Separate da una membrana semipermeabile, due soluzioni isotoniche non danno flusso netto di solvente.\n\nA) Anche un soluto non elettrolita (glucosio, urea) genera pressione osmotica: la natura salina del soluto non c'entra.\nC) La tensione di vapore del solvente puro non stabilisce se le due soluzioni hanno la stessa pressione osmotica.\nD) Lo stesso soluto a concentrazioni diverse dà pressioni osmotiche diverse.\nE) La miscibilità riguarda la possibilità di formare un'unica fase, non la pressione osmotica."
+    },
+    {
+      "id": "app26-1-02",
+      "numero": 2,
+      "unita": "u2",
+      "tipo": "multipla",
+      "argomento": "Percentuale peso/peso",
+      "testo": "Per definizione, una soluzione acquosa di cloruro di sodio al 5% peso/peso contiene 10 g di cloruro di sodio in:",
+      "opzioni": [
+        "210 g di soluzione",
+        "200 g di acqua",
+        "200 g di soluzione",
+        "200 cm³ di soluzione",
+        "200 cm³ di acqua"
+      ],
+      "corretta": 2,
+      "spiegazione": "Il 5% p/p indica 5 g di soluto ogni 100 g di soluzione (soluto + solvente). Con 10 g di NaCl la massa di soluzione è 10 g / 0,05 = 200 g.\n\nA) 10/210 × 100 ≈ 4,76%: è l'errore di sommare i 10 g di sale a 200 g già considerati come soluzione.\nB) 200 g di acqua + 10 g di sale = 210 g di soluzione, quindi ≈ 4,76% p/p: è l'errore di mettere il solvente al denominatore.\nD) La percentuale p/p è riferita alla massa della soluzione, non al volume; passare dal volume alla massa richiederebbe la densità.\nE) È un volume di solvente, non una massa di soluzione: anche con densità ≈ 1 g/cm³ la soluzione peserebbe ≈ 210 g."
+    },
+    {
+      "id": "app26-1-03",
+      "numero": 3,
+      "unita": "u3",
+      "tipo": "multipla",
+      "argomento": "Dipendenza della costante cinetica dalla temperatura",
+      "testo": "La costante cinetica di una reazione chimica:",
+      "opzioni": [
+        "aumenta all'aumentare della temperatura",
+        "aumenta all'aumentare della temperatura, ma solo nel caso di reazioni esoergoniche",
+        "non dipende dalla temperatura",
+        "diminuisce all'aumentare della temperatura",
+        "aumenta all'aumentare della temperatura, ma solo nel caso di reazioni endoergoniche"
+      ],
+      "corretta": 0,
+      "spiegazione": "Per l'equazione di Arrhenius, k = A·e^(−Ea/RT). Con energia di attivazione positiva, all'aumentare di T l'esponente diventa meno negativo e k cresce, qualunque sia il segno di ΔG.\n\nB) ΔG < 0 (esoergonica) riguarda la spontaneità, cioè la termodinamica, non la velocità: l'aumento di k con T vale per tutte le reazioni.\nC) T compare nell'esponente dell'equazione di Arrhenius: k ne dipende fortemente.\nD) È l'andamento opposto a quello previsto da Arrhenius con Ea > 0. Si confonde spesso con l'effetto di T sulla costante di equilibrio delle reazioni esotermiche.\nE) ΔG > 0 (endoergonica) riguarda anch'esso la termodinamica: k aumenta con T anche nelle reazioni esoergoniche."
+    },
+    {
+      "id": "app26-1-04",
+      "numero": 4,
+      "unita": "u4",
+      "tipo": "multipla",
+      "argomento": "Autoprotolisi dell'acqua",
+      "testo": "L'auto-protolisi dell'acqua consiste:",
+      "opzioni": [
+        "nella dissociazione dell'acqua in H₂ e O₂",
+        "nel trasferimento di una coppia di elettroni tra due molecole di acqua",
+        "nella formazione di H⁺ e O²⁻ come unici prodotti della dissociazione dell'acqua",
+        "nella dissociazione completa di tutte le molecole di acqua in H₃O⁺ e OH⁻",
+        "nel trasferimento di un protone da una molecola di acqua a un'altra con formazione di H₃O⁺ e OH⁻"
+      ],
+      "corretta": 4,
+      "spiegazione": "È una reazione acido-base di Brønsted: una molecola d'acqua cede un protone (diventa OH⁻), un'altra lo accetta (diventa H₃O⁺). Equilibrio: 2 H₂O ⇌ H₃O⁺ + OH⁻, con Kw = 1,0 × 10⁻¹⁴ a 25 °C.\n\nA) La scissione in H₂ e O₂ è una redox (es. elettrolisi), non un trasferimento di protone.\nB) Si trasferisce un protone, non una coppia di elettroni: il doppietto dell'ossigeno che lega H⁺ resta sulla molecola che accetta.\nC) Perdendo un solo protone l'acqua forma OH⁻, non O²⁻; e il protone non resta libero ma viene accettato da un'altra molecola d'acqua.\nD) L'equilibrio è fortemente spostato a sinistra: solo una frazione piccolissima delle molecole è ionizzata."
+    },
+    {
+      "id": "app26-1-05",
+      "numero": 5,
+      "unita": "u2",
+      "tipo": "multipla",
+      "argomento": "Legge di Dalton delle pressioni parziali",
+      "testo": "Nelle miscele gassose ideali, la pressione totale esercitata da una miscela di gas è:",
+      "opzioni": [
+        "la pressione parziale del gas presente in maggiore quantità",
+        "il prodotto tra le pressioni parziali dei singoli gas",
+        "la media aritmetica delle pressioni parziali dei singoli gas",
+        "la somma delle frazioni molari dei singoli gas",
+        "la somma delle pressioni parziali dei singoli gas"
+      ],
+      "corretta": 4,
+      "spiegazione": "Legge di Dalton: P_tot = Σ pᵢ. Ogni gas esercita la pressione che avrebbe da solo nello stesso volume e alla stessa temperatura (pᵢ = nᵢRT/V); poiché le moli si sommano, si sommano anche le pressioni parziali.\n\nA) Il gas più abbondante dà il contributo maggiore, ma anche gli altri contribuiscono.\nB) I contributi si sommano, non si moltiplicano: un prodotto di pressioni non ha nemmeno le dimensioni di una pressione.\nC) La media divide la somma per il numero di componenti: non è la pressione totale.\nD) La somma delle frazioni molari vale sempre 1 ed è adimensionale: non è una pressione."
+    },
+    {
+      "id": "app26-1-06",
+      "numero": 6,
+      "unita": "u2",
+      "tipo": "multipla",
+      "argomento": "Soluzione fisiologica",
+      "testo": "Una soluzione fisiologica di NaCl allo 0,9% peso/volume viene normalmente utilizzata per infusioni endovenose perché ha una pressione osmotica:",
+      "opzioni": [
+        "simile a quella del plasma e favorisce il passaggio dell'acqua all'interno delle cellule",
+        "nulla e impedisce il passaggio dell'acqua attraverso le membrane cellulari",
+        "simile a quella del plasma e mantiene pressoché costante il volume delle cellule",
+        "maggiore di quella del plasma e provoca il rigonfiamento delle cellule",
+        "minore di quella del plasma e provoca la disidratazione delle cellule"
+      ],
+      "corretta": 2,
+      "spiegazione": "NaCl 0,9% p/v (≈ 0,154 M, ≈ 0,3 Osm/L ideali) è praticamente isotonica con il plasma: l'acqua attraversa la membrana in entrambi i sensi senza flusso netto, e il volume cellulare resta costante.\n\nA) Pressione osmotica simile significa nessun ingresso netto di acqua: la seconda parte dell'affermazione contraddice la prima.\nB) Una soluzione di NaCl ha pressione osmotica non nulla; inoltre l'isotonia non blocca il passaggio dell'acqua, ne annulla solo il flusso netto.\nD) Una soluzione ipertonica richiama acqua fuori dalle cellule, che raggrinziscono (crenazione), non si gonfiano: effetti invertiti.\nE) Una soluzione ipotonica fa entrare acqua nelle cellule, che si gonfiano fino all'emolisi, non si disidratano: effetti invertiti."
+    },
+    {
+      "id": "app26-1-07",
+      "numero": 7,
+      "unita": "u7",
+      "tipo": "multipla",
+      "argomento": "Basi azotate: purine e pirimidine",
+      "testo": "Quale caratteristica strutturale distingue le purine dalle pirimidine?",
+      "opzioni": [
+        "Le purine sono costituite da anelli fenolici, mentre le pirimidine da anelli piridinici",
+        "Le pirimidine sono costituite da tre anelli aromatici condensati di cui uno indolico, mentre le purine contengono solo anelli imidazolici",
+        "Le purine possiedono un sistema biciclico formato da due anelli condensati, mentre le pirimidine hanno un solo anello",
+        "Le pirimidine sono prive di atomi di azoto, mentre le purine hanno tre atomi di azoto",
+        "Le purine contengono un gruppo fosfato, mentre le pirimidine no"
+      ],
+      "corretta": 2,
+      "spiegazione": "La purina è un anello pirimidinico a sei atomi condensato con un anello imidazolico a cinque atomi (sistema biciclico, 4 atomi di azoto). La pirimidina è un singolo anello a sei atomi con 2 atomi di azoto.\n\nA) Nessuna delle due contiene anelli fenolici; e l'anello pirimidinico ha due azoti, mentre la piridina ne ha uno solo.\nB) Le pirimidine hanno un solo anello; nelle purine l'anello imidazolico è fuso con uno pirimidinico. L'indolo è nel triptofano, non nelle basi azotate.\nD) Le pirimidine contengono 2 atomi di azoto e le purine 4, non 3.\nE) Il fosfato appartiene al nucleotide, non alla base azotata, ed è presente sia nei nucleotidi purinici sia in quelli pirimidinici."
+    },
+    {
+      "id": "app26-1-08",
+      "numero": 8,
+      "unita": "u6",
+      "tipo": "multipla",
+      "argomento": "Tautomeria cheto-enolica",
+      "testo": "Quale delle seguenti affermazioni sulla tautomeria cheto-enolica è corretta?",
+      "opzioni": [
+        "Avviene esclusivamente nelle aldeidi aromatiche",
+        "Consiste nella trasformazione irreversibile di un chetone in un alcol",
+        "È una reazione di ossidoriduzione",
+        "È l'equilibrio tra la forma carbonilica e la forma enolica della stessa molecola",
+        "Richiede sempre la presenza di ossigeno molecolare"
+      ],
+      "corretta": 3,
+      "spiegazione": "È un equilibrio reversibile tra due isomeri costituzionali (tautomeri): un idrogeno in α al carbonile migra sull'ossigeno e il C=O diventa un C=C con un −OH su uno dei due carboni (enolo). Richiede un H sul carbonio α.\n\nA) Basta un idrogeno in α al carbonile: l'acetone, chetone alifatico, dà tautomeria. Anzi, la benzaldeide, priva di H in α, non la dà.\nB) È un equilibrio reversibile, e l'enolo non è un alcol saturo: il suo −OH è legato a un carbonio del doppio legame.\nC) Si spostano un protone e un doppio legame; il numero di ossidazione medio del carbonio non cambia.\nE) L'ossigeno dell'enolo è lo stesso del carbonile: l'O₂ non partecipa."
+    },
+    {
+      "id": "app26-1-09",
+      "numero": 9,
+      "unita": "u7",
+      "tipo": "multipla",
+      "argomento": "Struttura del colesterolo",
+      "testo": "Il colesterolo è una molecola costituita da 27 atomi di carbonio con:",
+      "opzioni": [
+        "un gruppo OH in C7, doppio legame C5-C6 e catena alchilica in C17",
+        "un gruppo OH in C3, doppio legame C5-C6 e catena alchilica in C13",
+        "un gruppo OH in C3, doppio legame C5-C6 e catena alchilica in C27",
+        "un gruppo OH in C3, doppio legame C5-C6 e catena alchilica in C17",
+        "un gruppo OH in C3, doppio legame C4-C5 e catena alchilica in C17"
+      ],
+      "corretta": 3,
+      "spiegazione": "Il colesterolo (colest-5-en-3β-olo) ha l'ossidrile in C3 (anello A), il doppio legame tra C5 e C6 e la catena laterale di 8 atomi di carbonio legata al C17 dell'anello D.\n\nA) L'ossidrile è in C3, non in C7.\nB) Il C13 porta un gruppo metilico (C18); la catena laterale è legata al C17.\nC) Il C27 è un carbonio terminale della catena laterale, non il punto in cui la catena si attacca al nucleo steroideo.\nE) Il doppio legame è tra C5 e C6 (Δ5), non tra C4 e C5."
+    },
+    {
+      "id": "app26-1-10",
+      "numero": 10,
+      "unita": "u2",
+      "tipo": "multipla",
+      "argomento": "Elettroliti e conducibilità",
+      "testo": "Quale delle seguenti sostanze è principalmente responsabile della conducibilità elettrica di una soluzione?",
+      "opzioni": [
+        "Urea",
+        "NaCl",
+        "Saccarosio",
+        "Glucosio",
+        "Lattosio"
+      ],
+      "corretta": 1,
+      "spiegazione": "La conducibilità di una soluzione è dovuta agli ioni mobili. NaCl è un elettrolita forte: in acqua si dissocia completamente in Na⁺ e Cl⁻.\n\nA) L'urea è un non elettrolita: si scioglie come molecola neutra.\nC) Il saccarosio è un non elettrolita: molto solubile, ma non libera ioni.\nD) Il glucosio è un non elettrolita: le sue molecole restano neutre in soluzione.\nE) Il lattosio è un non elettrolita: non si dissocia in ioni."
+    },
+    {
+      "id": "app26-1-11",
+      "numero": 11,
+      "unita": "u4",
+      "tipo": "multipla",
+      "argomento": "Variazione del numero di ossidazione",
+      "testo": "Se in seguito a una reazione chimica un elemento passa da numero di ossidazione +2 a numero di ossidazione −2, significa che:",
+      "opzioni": [
+        "si è ridotto allo stato elementare",
+        "si è ridotto cedendo 4 elettroni",
+        "si è ossidato acquistando 4 elettroni",
+        "si è ridotto acquistando 4 elettroni",
+        "si è ossidato cedendo 4 elettroni"
+      ],
+      "corretta": 3,
+      "spiegazione": "Il numero di ossidazione scende di 4 unità (da +2 a −2): è una riduzione, che corrisponde all'acquisto formale di 4 elettroni per atomo.\n\nA) Allo stato elementare il numero di ossidazione è 0, non −2.\nB) Cedere elettroni fa aumentare il numero di ossidazione: riduzione e cessione di elettroni sono incompatibili.\nC) Acquistare elettroni è la definizione di riduzione, non di ossidazione.\nE) Cedendo 4 elettroni il numero di ossidazione salirebbe da +2 a +6."
+    },
+    {
+      "id": "app26-1-12",
+      "numero": 12,
+      "unita": "u1",
+      "tipo": "multipla",
+      "argomento": "Tensione di vapore di un liquido puro",
+      "testo": "La tensione (pressione) di vapore di un liquido puro dipende:",
+      "opzioni": [
+        "dalla pressione esterna",
+        "dalla natura del liquido e dalla temperatura",
+        "dalla densità",
+        "solo dalla natura del liquido",
+        "solo dalla temperatura"
+      ],
+      "corretta": 1,
+      "spiegazione": "La tensione di vapore è la pressione del vapore in equilibrio con il proprio liquido. Dipende dalla natura del liquido (più forti le forze intermolecolari, minore la tensione di vapore) e cresce con la temperatura.\n\nA) La pressione esterna determina la temperatura di ebollizione (il liquido bolle quando la sua tensione di vapore la eguaglia), non la tensione di vapore.\nC) La densità non è il parametro che governa l'equilibrio liquido-vapore.\nD) Per uno stesso liquido la tensione di vapore aumenta con la temperatura: manca un fattore.\nE) A parità di temperatura liquidi diversi hanno tensioni di vapore diverse: manca un fattore."
+    },
+    {
+      "id": "app26-1-13",
+      "numero": 13,
+      "unita": "u6",
+      "tipo": "multipla",
+      "argomento": "Condensazione di Claisen",
+      "testo": "Quale dei seguenti esteri NON può dare la condensazione di Claisen reagendo con sé stesso?",
+      "opzioni": [
+        "Propionato di etile",
+        "Acetato di fenile",
+        "Acetato di etile",
+        "Formiato di etile",
+        "Butirrato di metile"
+      ],
+      "corretta": 3,
+      "spiegazione": "L'autocondensazione di Claisen richiede la formazione di un enolato, cioè almeno un idrogeno sul carbonio α della parte acilica. Nel formiato di etile, H−CO−O−CH₂CH₃, il carbonio carbonilico porta solo un H: non c'è carbonio α sul lato acilico. Il gruppo etile è separato dal carbonile da un ossigeno e non conta.\n\nA) CH₃−CH₂−CO−OEt: il CH₂ in α ha due idrogeni, l'enolato si forma.\nB) CH₃−CO−OPh: il CH₃ in α ha tre idrogeni; il fenile sta sul lato alcolico e non impedisce la reazione.\nC) CH₃−CO−OEt: è l'esempio classico, dà acetoacetato di etile.\nE) CH₃CH₂CH₂−CO−OCH₃: il CH₂ in α ha due idrogeni."
+    },
+    {
+      "id": "app26-1-14",
+      "numero": 14,
+      "unita": "u5",
+      "tipo": "multipla",
+      "argomento": "Idratazione acido-catalizzata degli alcheni",
+      "testo": "L'1-butene reagisce con H₂O in presenza di H₂SO₄ per dare come prodotto principale:",
+      "opzioni": [
+        "butano",
+        "1,2-butandiolo",
+        "1-butanolo",
+        "1-butino",
+        "2-butanolo"
+      ],
+      "corretta": 4,
+      "spiegazione": "Addizione elettrofila: H⁺ si lega al C1 e si forma il carbocatione secondario in C2, più stabile del primario; l'acqua lo attacca e, persa un protone, dà CH₃−CH(OH)−CH₂−CH₃. È la regola di Markovnikov.\n\nA) Il butano si ottiene per idrogenazione (H₂ con catalizzatore metallico), non per idratazione.\nB) L'idratazione aggiunge H e OH: un solo ossidrile. Il diolo richiede un'ossidazione (es. KMnO₄ diluito).\nC) È il prodotto anti-Markovnikov: richiederebbe il carbocatione primario, meno stabile.\nD) Un'addizione al doppio legame lo consuma; non può generare un triplo legame."
+    },
+    {
+      "id": "app26-1-15",
+      "numero": 15,
+      "unita": "u3",
+      "tipo": "multipla",
+      "argomento": "Prodotto di solubilità",
+      "testo": "Il prodotto di solubilità, indicato con Kps, è l'espressione di:",
+      "opzioni": [
+        "una variazione di concentrazione",
+        "una costante di equilibrio",
+        "una costante cinetica",
+        "un fattore correttivo della legge di Raoult",
+        "una costante elettrochimica"
+      ],
+      "corretta": 1,
+      "spiegazione": "Kps è la costante dell'equilibrio eterogeneo tra un sale poco solubile e i suoi ioni in soluzione satura, es. AgCl(s) ⇌ Ag⁺ + Cl⁻, Kps = [Ag⁺][Cl⁻]. Il solido non compare perché la sua attività vale 1.\n\nA) È un prodotto di concentrazioni (attività) all'equilibrio, non una differenza tra concentrazioni.\nC) Descrive la posizione dell'equilibrio, non la velocità con cui viene raggiunto.\nD) Il fattore correttivo delle proprietà colligative per gli elettroliti è il coefficiente di van't Hoff, non Kps.\nE) Nella dissoluzione di un sale non c'è trasferimento di elettroni."
+    },
+    {
+      "id": "app26-1-16",
+      "numero": 16,
+      "unita": "u7",
+      "tipo": "multipla",
+      "argomento": "Proiezione di Fischer degli amminoacidi",
+      "testo": "Nella rappresentazione di Fischer di un α-amminoacido appartenente alla serie L, dove è collocato il gruppo amminico?",
+      "opzioni": [
+        "In alto rispetto al carbonio α",
+        "A destra del carbonio α",
+        "In basso rispetto al carbonio α",
+        "La sua posizione dipende dalla natura della catena laterale",
+        "A sinistra del carbonio α"
+      ],
+      "corretta": 4,
+      "spiegazione": "Nella proiezione di Fischer standard il −COOH è in alto e la catena laterale R in basso; nella serie L il −NH₂ è a sinistra e l'H a destra (come l'OH della L-gliceraldeide).\n\nA) In alto, per convenzione, c'è il gruppo carbossilico.\nB) Il gruppo amminico a destra identifica la serie D.\nC) In basso, per convenzione, c'è la catena laterale.\nD) La posizione dipende solo dalla serie (D o L). Non va confusa con la configurazione R/S, che invece dipende dalle priorità dei sostituenti: la L-cisteina è R."
+    },
+    {
+      "id": "app26-1-17",
+      "numero": 17,
+      "unita": "u1",
+      "tipo": "multipla",
+      "argomento": "Principio di Avogadro",
+      "testo": "In condizioni di idealità, alla stessa T e P, tre recipienti da 5 dm³ ciascuno contengono rispettivamente H₂, CO₂ e C₂H₆ gassosi. Quale recipiente contiene più molecole?",
+      "opzioni": [
+        "Il numero di molecole è lo stesso nei tre recipienti",
+        "Quello contenente C₂H₆",
+        "Quello contenente CO₂",
+        "Non lo si può stabilire se non si conoscono i valori specifici di T e P",
+        "Quello contenente H₂"
+      ],
+      "corretta": 0,
+      "spiegazione": "Da PV = nRT, a parità di P, V e T il numero di moli è lo stesso per qualunque gas ideale (principio di Avogadro); quindi è uguale anche il numero di molecole N = n·Nₐ.\n\nB) C₂H₆ ha più atomi per molecola: si confonde il numero di atomi con quello di molecole.\nC) La massa molare maggiore di CO₂ cambia la massa del gas, non il numero di molecole.\nD) I valori di T e P servono per calcolare il numero assoluto, non per il confronto: basta sapere che sono uguali.\nE) La massa molare minore di H₂ dà una massa minore, non più molecole."
+    },
+    {
+      "id": "app26-1-18",
+      "numero": 18,
+      "unita": "u7",
+      "tipo": "multipla",
+      "argomento": "Legame glicosidico",
+      "testo": "Quale delle seguenti affermazioni sul legame glicosidico è corretta?",
+      "opzioni": [
+        "È un legame che impedisce ai monosaccaridi di formare strutture cicliche",
+        "È un legame covalente che unisce due monosaccaridi attraverso il carbonio anomerico di uno zucchero",
+        "È un legame covalente che unisce gli aminoacidi per formare proteine",
+        "È un legame ionico che si forma in presenza di sali minerali",
+        "È un legame che determina esclusivamente la struttura tridimensionale dei polisaccaridi e non è coinvolto nella loro formazione"
+      ],
+      "corretta": 1,
+      "spiegazione": "Il legame O-glicosidico è un legame covalente (acetalico) tra il carbonio anomerico di un monosaccaride ciclico e l'ossigeno di un ossidrile di un altro zucchero (o di un'altra molecola), con eliminazione di acqua.\n\nA) Il carbonio anomerico esiste proprio perché il monosaccaride è già ciclizzato: il legame glicosidico presuppone la forma ciclica.\nC) Gli amminoacidi sono uniti dal legame peptidico (ammidico).\nD) È un legame covalente, non ionico.\nE) È proprio il legame che unisce i monomeri nella catena; il tipo di legame (α o β, 1→4 o 1→6) ne influenza anche la forma."
+    },
+    {
+      "id": "app26-1-19",
+      "numero": 19,
+      "unita": "u3",
+      "tipo": "multipla",
+      "argomento": "Bilanciamento delle reazioni",
+      "testo": "Indicare la coppia di coefficienti a e b che bilanciano la seguente reazione chimica: 2 H₃PO₄ + 3 Ca(OH)₂ → a Ca₃(PO₄)₂ + b H₂O",
+      "opzioni": [
+        "a = 2; b = 3",
+        "a = 1; b = 6",
+        "a = 2; b = 6",
+        "a = 1; b = 2",
+        "a = 1; b = 3"
+      ],
+      "corretta": 1,
+      "spiegazione": "Ca: 3 nei reagenti → a = 1. H: 2·3 + 3·2 = 12 nei reagenti → b = 12/2 = 6. Verifica: P 2 = 2; O 8 + 6 = 14 = 8 + 6.\n\nA) Nei prodotti 6 Ca e 6 H contro 3 Ca e 12 H nei reagenti.\nC) L'idrogeno torna (12), ma i Ca nei prodotti sono 6 contro 3.\nD) Nei prodotti solo 4 H contro 12.\nE) Nei prodotti solo 6 H contro 12: si contano solo gli H di Ca(OH)₂ e si dimenticano quelli di H₃PO₄."
+    },
+    {
+      "id": "app26-1-20",
+      "numero": 20,
+      "unita": "u4",
+      "tipo": "multipla",
+      "argomento": "Teoria di Brønsted-Lowry",
+      "testo": "Secondo la teoria di Brønsted e Lowry una reazione acido-base:",
+      "opzioni": [
+        "è sempre quantitativa",
+        "decorre con scambio di elettroni",
+        "non decorre se uno dei due reagenti è una specie debole",
+        "prevede che la base ceda all'acido uno o più protoni",
+        "prevede che l'acido ceda alla base uno o più protoni"
+      ],
+      "corretta": 4,
+      "spiegazione": "Per Brønsted e Lowry l'acido è donatore di protoni (H⁺) e la base accettore; un acido poliprotico può cederne più di uno, in tappe successive.\n\nA) L'estensione dipende dalla forza relativa delle due coppie coniugate: molte reazioni acido-base sono equilibri.\nB) Lo scambio di elettroni caratterizza le redox; in quelle acido-base si scambiano protoni.\nC) Anche le specie deboli reagiscono: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O.\nD) Il verso è invertito: il protone passa dall'acido alla base."
+    },
+    {
+      "id": "app26-1-21",
+      "numero": 21,
+      "unita": "u1",
+      "tipo": "multipla",
+      "argomento": "Geometria molecolare (VSEPR)",
+      "testo": "La struttura delle molecole H₂O e CO₂ è rispettivamente:",
+      "opzioni": [
+        "non lineare e lineare",
+        "lineare e lineare",
+        "non lineare e ciclica",
+        "lineare e non lineare",
+        "non lineare e non lineare"
+      ],
+      "corretta": 0,
+      "spiegazione": "VSEPR: in H₂O l'ossigeno ha 2 legami e 2 coppie solitarie (4 domini, sp³), molecola angolare con angolo ≈ 104,5°. In CO₂ il carbonio ha 2 domini (ciascun doppio legame conta come uno) e nessuna coppia solitaria (sp): molecola lineare, 180°.\n\nB) H₂O non è lineare: le coppie solitarie piegano la molecola.\nC) In CO₂ i due ossigeni stanno ai lati opposti del carbonio e non sono legati tra loro: nessun anello.\nD) Geometrie invertite.\nE) CO₂ è lineare: proprio per questo, pur avendo legami polari, è apolare."
+    },
+    {
+      "id": "app26-1-22",
+      "numero": 22,
+      "unita": "u4",
+      "tipo": "completamento",
+      "argomento": "Acidi poliprotici",
+      "testo": "L'acido ortofosforico, H₃PO₄, è caratterizzato da un numero di costanti di dissociazione acida pari a ……",
+      "accettate": [
+        "3",
+        "tre"
+      ],
+      "spiegazione": "H₃PO₄ è un acido triprotico: cede tre protoni in tre tappe successive, ognuna con la propria costante (Ka1 > Ka2 > Ka3): H₃PO₄ → H₂PO₄⁻ → HPO₄²⁻ → PO₄³⁻. La coppia H₂PO₄⁻/HPO₄²⁻ è uno dei tamponi fisiologici."
+    },
+    {
+      "id": "app26-1-23",
+      "numero": 23,
+      "unita": "u3",
+      "tipo": "completamento",
+      "argomento": "Bilanciamento delle reazioni",
+      "testo": "La reazione Na₂SO₄ + CaCO₃ + C → Na₂CO₃ + CaS + CO₂ non è bilanciata. Bilanciandola, i coefficienti di CO₂ e …… devono coincidere.",
+      "accettate": [
+        "C",
+        "carbonio",
+        "carbonio elementare"
+      ],
+      "spiegazione": "Bilanciata: Na₂SO₄ + CaCO₃ + 2 C → Na₂CO₃ + CaS + 2 CO₂. Na, S e Ca impongono coefficiente 1 a Na₂SO₄, CaCO₃, Na₂CO₃ e CaS. Ossigeno: 4 + 3 = 7 a sinistra; 3 in Na₂CO₃, quindi 4 in CO₂ → coefficiente 2. Carbonio: a destra 1 + 2 = 3, a sinistra 1 da CaCO₃ → servono 2 C. Il carbonio elementare e CO₂ hanno entrambi coefficiente 2."
+    },
+    {
+      "id": "app26-1-24",
+      "numero": 24,
+      "unita": "u1",
+      "tipo": "completamento",
+      "argomento": "Legge di Gay-Lussac",
+      "testo": "Secondo l'equazione dei gas ideali, a volume costante la …… e la temperatura assoluta di una data quantità di gas sono tra loro direttamente proporzionali.",
+      "accettate": [
+        "pressione"
+      ],
+      "spiegazione": "Da pV = nRT, con n e V costanti, p = (nR/V)·T: la pressione è direttamente proporzionale alla temperatura assoluta (seconda legge di Gay-Lussac). Raddoppiando T in kelvin raddoppia p. Attenzione: con T in °C la proporzionalità diretta non vale."
+    },
+    {
+      "id": "app26-1-25",
+      "numero": 25,
+      "unita": "u7",
+      "tipo": "completamento",
+      "argomento": "Mutarotazione",
+      "testo": "La variazione dell'angolo di rotazione ottica di una soluzione zuccherina nel tempo, dovuta all'equilibrio tra le forme α e β, è chiamata ……",
+      "accettate": [
+        "mutarotazione"
+      ],
+      "spiegazione": "Gli anomeri α e β hanno poteri rotatori specifici diversi e in soluzione si interconvertono passando per la forma aperta. Finché le proporzioni cambiano, cambia anche l'angolo di rotazione; all'equilibrio l'angolo si stabilizza (per il D-glucosio circa 36% α e 64% β)."
+    },
+    {
+      "id": "app26-1-26",
+      "numero": 26,
+      "unita": "u6",
+      "tipo": "completamento",
+      "argomento": "Basicità e nucleofilicità delle ammine",
+      "testo": "La nucleofilicità di un'ammina viene diminuita dalla presenza di un forte ingombro …… generato dai sostituenti legati all'atomo di azoto.",
+      "accettate": [
+        "sterico"
+      ],
+      "spiegazione": "I sostituenti voluminosi sull'azoto ostacolano fisicamente l'avvicinamento del doppietto libero all'elettrofilo (ingombro sterico): l'attacco è più lento e la nucleofilicità diminuisce. La nucleofilicità risente dell'ingombro più della basicità, perché il protone è piccolo."
+    },
+    {
+      "id": "app26-1-27",
+      "numero": 27,
+      "unita": "u6",
+      "tipo": "completamento",
+      "argomento": "Formazione di sali delle ammine",
+      "testo": "La reazione tra una ammina ed un acido di Brønsted porta alla formazione di un sale di ……",
+      "accettate": [
+        "ammonio",
+        "alchilammonio"
+      ],
+      "spiegazione": "Il doppietto libero dell'azoto accetta il protone dell'acido: R−NH₂ + HA → R−NH₃⁺ + A⁻. Lo ione ammonio sostituito e l'anione formano un sale di ammonio, più solubile in acqua dell'ammina libera (per questo molti farmaci amminici si somministrano come cloridrati)."
+    },
+    {
+      "id": "app26-1-28",
+      "numero": 28,
+      "unita": "u2",
+      "tipo": "completamento",
+      "argomento": "Osmolarità",
+      "testo": "Una soluzione di cloruro di calcio 0,1 M ha una osmolarità pari a …… Osm/L.",
+      "accettate": [
+        "0,3"
+      ],
+      "spiegazione": "CaCl₂ → Ca²⁺ + 2 Cl⁻: ogni unità formula libera 3 particelle (i = 3, coefficiente di van't Hoff ideale). Osmolarità = i·M = 3 × 0,1 = 0,3 Osm/L. Errore tipico: dimenticare van't Hoff (0,1) o contare 2 ioni come per NaCl (0,2)."
+    },
+    {
+      "id": "app26-1-29",
+      "numero": 29,
+      "unita": "u3",
+      "tipo": "completamento",
+      "argomento": "Reagente limitante",
+      "testo": "Data la reazione quantitativa A₂ + B₂ → 2 AB, in presenza di 2 moli di A₂ e 5 moli di B₂ si formano …… moli di AB.",
+      "accettate": [
+        "4",
+        "quattro"
+      ],
+      "spiegazione": "A₂ e B₂ reagiscono 1:1: le 2 mol di A₂ consumano solo 2 mol di B₂ (ne restano 3). A₂ è il reagente limitante; ogni mole di A₂ dà 2 mol di AB, quindi 2 × 2 = 4 mol di AB. Errore tipico: calcolare sul reagente in eccesso (10 mol) o sommare i reagenti (7 mol)."
+    },
+    {
+      "id": "app26-1-30",
+      "numero": 30,
+      "unita": "u5",
+      "tipo": "completamento",
+      "argomento": "Dieni coniugati",
+      "testo": "L'isoprene (2-metil-1,3-butadiene) contiene due doppi legami ……",
+      "accettate": [
+        "coniugati",
+        "coniugato"
+      ],
+      "spiegazione": "CH₂=C(CH₃)−CH=CH₂: i due doppi legami sono separati da un solo legame semplice, quindi sono coniugati e gli elettroni π si delocalizzano sui quattro carboni della catena principale. Se fossero separati da due o più legami semplici sarebbero isolati; se adiacenti sullo stesso carbonio, cumulati."
+    },
+    {
+      "id": "app26-1-31",
+      "numero": 31,
+      "unita": "u1",
+      "tipo": "completamento",
+      "argomento": "Massa molecolare",
+      "testo": "Le masse atomiche relative arrotondate di idrogeno, carbonio e azoto sono rispettivamente 1, 12 e 14. Pertanto, …… è la massa molecolare relativa di C₃H₇NH₂.",
+      "accettate": [
+        "59",
+        "cinquantanove"
+      ],
+      "spiegazione": "In C₃H₇NH₂ ci sono 3 C, 7 + 2 = 9 H e 1 N: 3 × 12 + 9 × 1 + 14 = 36 + 9 + 14 = 59. È una massa relativa, quindi adimensionale. Errore tipico: dimenticare i 2 H del gruppo amminico (57)."
+    }
+  ]
+}

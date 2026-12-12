@@ -137,9 +137,9 @@ const ok = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if (!
       const m = M();
       const c = componiTest('all').domande;
       return { completo: c.length, pulito: !c.some(q => q.raccolta || q.appello),
-        ap: m.appelli.length === 2 && m.appelli.every(a => a.domande.length === 31) };
+        ap: m.appelli.length >= 2 && m.appelli.every(a => a.domande.length === 31) };
     }, mid);
-    ok(reg.completo === 31 && reg.pulito && reg.ap, `${mid}: test completo 31 senza domande esterne, due appelli da 31`);
+    ok(reg.completo === 31 && reg.pulito && reg.ap, `${mid}: test completo 31 senza domande esterne, almeno due appelli da 31`);
   }
 
   // 11. versione e cache offline della raccolta

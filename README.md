@@ -27,7 +27,8 @@ esportazione e importazione di un file JSON.
   con l'altro tipo della stessa unità e il fatto viene dichiarato prima di
   iniziare.
 - **Appelli ufficiali**: per ogni materia le prove reali del semestre filtro
-  2025 (1° e 2° appello), ciascuna intera, 31 quesiti nell'ordine originale,
+  2025 (1° e 2° appello) e, per chimica, il 1° appello 2026/27 del 10 dicembre
+  2026; ciascuna intera, 31 quesiti nell'ordine originale,
   con le chiavi ufficiali e spiegazioni scritte per il banco. Stanno fuori dai
   test per unità e da «tutto il programma», così restano una simulazione
   pulita; gli errori fatti lì entrano comunque in «I miei errori» e nei
