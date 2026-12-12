@@ -1,0 +1,78 @@
+{
+  "lotto": "chimica-u1-04",
+  "unita": "u1",
+  "generato": "2026-12-12",
+  "domande": [
+    {
+      "id": "u1-9001",
+      "unita": "u1",
+      "tipo": "multipla",
+      "argomento": "Tensione di vapore di un liquido puro",
+      "testo": "La tensione (pressione) di vapore di un liquido puro dipende:",
+      "opzioni": [
+        "dalla pressione esterna",
+        "dalla densità",
+        "dalla natura del liquido e dalla temperatura",
+        "solo dalla natura del liquido",
+        "solo dalla temperatura"
+      ],
+      "corretta": 2,
+      "spiegazione": "La tensione di vapore è la pressione del vapore in equilibrio con il proprio liquido. Dipende dalla natura del liquido (più forti le forze intermolecolari, minore la tensione di vapore) e cresce con la temperatura.\n\nA) La pressione esterna determina la temperatura di ebollizione (il liquido bolle quando la sua tensione di vapore la eguaglia), non la tensione di vapore.\nB) La densità non è il parametro che governa l'equilibrio liquido-vapore.\nD) Per uno stesso liquido la tensione di vapore aumenta con la temperatura: manca un fattore.\nE) A parità di temperatura liquidi diversi hanno tensioni di vapore diverse: manca un fattore."
+    },
+    {
+      "id": "u1-9002",
+      "unita": "u1",
+      "tipo": "multipla",
+      "argomento": "Principio di Avogadro",
+      "testo": "In condizioni di idealità, alla stessa T e P, tre recipienti da 5 dm³ ciascuno contengono rispettivamente H₂, CO₂ e C₂H₆ gassosi. Quale recipiente contiene più molecole?",
+      "opzioni": [
+        "Quello contenente C₂H₆",
+        "Il numero di molecole è lo stesso nei tre recipienti",
+        "Quello contenente CO₂",
+        "Non lo si può stabilire se non si conoscono i valori specifici di T e P",
+        "Quello contenente H₂"
+      ],
+      "corretta": 1,
+      "spiegazione": "Da PV = nRT, a parità di P, V e T il numero di moli è lo stesso per qualunque gas ideale (principio di Avogadro); quindi è uguale anche il numero di molecole N = n·Nₐ.\n\nA) C₂H₆ ha più atomi per molecola: si confonde il numero di atomi con quello di molecole.\nC) La massa molare maggiore di CO₂ cambia la massa del gas, non il numero di molecole.\nD) I valori di T e P servono per calcolare il numero assoluto, non per il confronto: basta sapere che sono uguali.\nE) La massa molare minore di H₂ dà una massa minore, non più molecole."
+    },
+    {
+      "id": "u1-9003",
+      "unita": "u1",
+      "tipo": "multipla",
+      "argomento": "Geometria molecolare (VSEPR)",
+      "testo": "La struttura delle molecole H₂O e CO₂ è rispettivamente:",
+      "opzioni": [
+        "non lineare e lineare",
+        "lineare e lineare",
+        "non lineare e ciclica",
+        "lineare e non lineare",
+        "non lineare e non lineare"
+      ],
+      "corretta": 0,
+      "spiegazione": "VSEPR: in H₂O l'ossigeno ha 2 legami e 2 coppie solitarie (4 domini, sp³), molecola angolare con angolo ≈ 104,5°. In CO₂ il carbonio ha 2 domini (ciascun doppio legame conta come uno) e nessuna coppia solitaria (sp): molecola lineare, 180°.\n\nB) H₂O non è lineare: le coppie solitarie piegano la molecola.\nC) In CO₂ i due ossigeni stanno ai lati opposti del carbonio e non sono legati tra loro: nessun anello.\nD) Geometrie invertite.\nE) CO₂ è lineare: proprio per questo, pur avendo legami polari, è apolare."
+    },
+    {
+      "id": "u1-9004",
+      "unita": "u1",
+      "tipo": "completamento",
+      "argomento": "Legge di Gay-Lussac",
+      "testo": "Secondo l'equazione dei gas ideali, a volume costante la …… e la temperatura assoluta di una data quantità di gas sono tra loro direttamente proporzionali.",
+      "accettate": [
+        "pressione"
+      ],
+      "spiegazione": "Da pV = nRT, con n e V costanti, p = (nR/V)·T: la pressione è direttamente proporzionale alla temperatura assoluta (seconda legge di Gay-Lussac). Raddoppiando T in kelvin raddoppia p. Attenzione: con T in °C la proporzionalità diretta non vale."
+    },
+    {
+      "id": "u1-9005",
+      "unita": "u1",
+      "tipo": "completamento",
+      "argomento": "Massa molecolare",
+      "testo": "Le masse atomiche relative arrotondate di idrogeno, carbonio e azoto sono rispettivamente 1, 12 e 14. Pertanto, …… è la massa molecolare relativa di C₃H₇NH₂.",
+      "accettate": [
+        "59",
+        "cinquantanove"
+      ],
+      "spiegazione": "In C₃H₇NH₂ ci sono 3 C, 7 + 2 = 9 H e 1 N: 3 × 12 + 9 × 1 + 14 = 36 + 9 + 14 = 59. È una massa relativa, quindi adimensionale. Errore tipico: dimenticare i 2 H del gruppo amminico (57)."
+    }
+  ]
+}

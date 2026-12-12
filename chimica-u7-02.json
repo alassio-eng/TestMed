@@ -1,0 +1,82 @@
+{
+  "lotto": "chimica-u7-02",
+  "unita": "u7",
+  "generato": "2026-12-12",
+  "domande": [
+    {
+      "id": "u7-9001",
+      "unita": "u7",
+      "tipo": "multipla",
+      "argomento": "Basi azotate: purine e pirimidine",
+      "testo": "Quale caratteristica strutturale distingue le purine dalle pirimidine?",
+      "opzioni": [
+        "Le purine possiedono un sistema biciclico formato da due anelli condensati, mentre le pirimidine hanno un solo anello",
+        "Le purine sono costituite da anelli fenolici, mentre le pirimidine da anelli piridinici",
+        "Le pirimidine sono costituite da tre anelli aromatici condensati di cui uno indolico, mentre le purine contengono solo anelli imidazolici",
+        "Le pirimidine sono prive di atomi di azoto, mentre le purine hanno tre atomi di azoto",
+        "Le purine contengono un gruppo fosfato, mentre le pirimidine no"
+      ],
+      "corretta": 0,
+      "spiegazione": "La purina è un anello pirimidinico a sei atomi condensato con un anello imidazolico a cinque atomi (sistema biciclico, 4 atomi di azoto). La pirimidina è un singolo anello a sei atomi con 2 atomi di azoto.\n\nB) Nessuna delle due contiene anelli fenolici; e l'anello pirimidinico ha due azoti, mentre la piridina ne ha uno solo.\nC) Le pirimidine hanno un solo anello; nelle purine l'anello imidazolico è fuso con uno pirimidinico. L'indolo è nel triptofano, non nelle basi azotate.\nD) Le pirimidine contengono 2 atomi di azoto e le purine 4, non 3.\nE) Il fosfato appartiene al nucleotide, non alla base azotata, ed è presente sia nei nucleotidi purinici sia in quelli pirimidinici."
+    },
+    {
+      "id": "u7-9002",
+      "unita": "u7",
+      "tipo": "multipla",
+      "argomento": "Struttura del colesterolo",
+      "testo": "Il colesterolo è una molecola costituita da 27 atomi di carbonio con:",
+      "opzioni": [
+        "un gruppo OH in C7, doppio legame C5-C6 e catena alchilica in C17",
+        "un gruppo OH in C3, doppio legame C5-C6 e catena alchilica in C13",
+        "un gruppo OH in C3, doppio legame C5-C6 e catena alchilica in C27",
+        "un gruppo OH in C3, doppio legame C4-C5 e catena alchilica in C17",
+        "un gruppo OH in C3, doppio legame C5-C6 e catena alchilica in C17"
+      ],
+      "corretta": 4,
+      "spiegazione": "Il colesterolo (colest-5-en-3β-olo) ha l'ossidrile in C3 (anello A), il doppio legame tra C5 e C6 e la catena laterale di 8 atomi di carbonio legata al C17 dell'anello D.\n\nA) L'ossidrile è in C3, non in C7.\nB) Il C13 porta un gruppo metilico (C18); la catena laterale è legata al C17.\nC) Il C27 è un carbonio terminale della catena laterale, non il punto in cui la catena si attacca al nucleo steroideo.\nD) Il doppio legame è tra C5 e C6 (Δ5), non tra C4 e C5."
+    },
+    {
+      "id": "u7-9003",
+      "unita": "u7",
+      "tipo": "multipla",
+      "argomento": "Proiezione di Fischer degli amminoacidi",
+      "testo": "Nella rappresentazione di Fischer di un α-amminoacido appartenente alla serie L, dove è collocato il gruppo amminico?",
+      "opzioni": [
+        "In alto rispetto al carbonio α",
+        "A destra del carbonio α",
+        "In basso rispetto al carbonio α",
+        "A sinistra del carbonio α",
+        "La sua posizione dipende dalla natura della catena laterale"
+      ],
+      "corretta": 3,
+      "spiegazione": "Nella proiezione di Fischer standard il −COOH è in alto e la catena laterale R in basso; nella serie L il −NH₂ è a sinistra e l'H a destra (come l'OH della L-gliceraldeide).\n\nA) In alto, per convenzione, c'è il gruppo carbossilico.\nB) Il gruppo amminico a destra identifica la serie D.\nC) In basso, per convenzione, c'è la catena laterale.\nE) La posizione dipende solo dalla serie (D o L). Non va confusa con la configurazione R/S, che invece dipende dalle priorità dei sostituenti: la L-cisteina è R."
+    },
+    {
+      "id": "u7-9004",
+      "unita": "u7",
+      "tipo": "multipla",
+      "argomento": "Legame glicosidico",
+      "testo": "Quale delle seguenti affermazioni sul legame glicosidico è corretta?",
+      "opzioni": [
+        "È un legame che impedisce ai monosaccaridi di formare strutture cicliche",
+        "È un legame covalente che unisce gli aminoacidi per formare proteine",
+        "È un legame ionico che si forma in presenza di sali minerali",
+        "È un legame che determina esclusivamente la struttura tridimensionale dei polisaccaridi e non è coinvolto nella loro formazione",
+        "È un legame covalente che unisce due monosaccaridi attraverso il carbonio anomerico di uno zucchero"
+      ],
+      "corretta": 4,
+      "spiegazione": "Il legame O-glicosidico è un legame covalente (acetalico) tra il carbonio anomerico di un monosaccaride ciclico e l'ossigeno di un ossidrile di un altro zucchero (o di un'altra molecola), con eliminazione di acqua.\n\nA) Il carbonio anomerico esiste proprio perché il monosaccaride è già ciclizzato: il legame glicosidico presuppone la forma ciclica.\nB) Gli amminoacidi sono uniti dal legame peptidico (ammidico).\nC) È un legame covalente, non ionico.\nD) È proprio il legame che unisce i monomeri nella catena; il tipo di legame (α o β, 1→4 o 1→6) ne influenza anche la forma."
+    },
+    {
+      "id": "u7-9005",
+      "unita": "u7",
+      "tipo": "completamento",
+      "argomento": "Mutarotazione",
+      "testo": "La variazione dell'angolo di rotazione ottica di una soluzione zuccherina nel tempo, dovuta all'equilibrio tra le forme α e β, è chiamata ……",
+      "accettate": [
+        "mutarotazione"
+      ],
+      "spiegazione": "Gli anomeri α e β hanno poteri rotatori specifici diversi e in soluzione si interconvertono passando per la forma aperta. Finché le proporzioni cambiano, cambia anche l'angolo di rotazione; all'equilibrio l'angolo si stabilizza (per il D-glucosio circa 36% α e 64% β)."
+    }
+  ]
+}
